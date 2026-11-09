@@ -1,0 +1,6 @@
+runtime: python312
+entrypoint: gunicorn -b :$PORT main:app
+env_variables:
+  MAX_TEXT_LENGTH: "1000"
+  TASKS_LOCATION: "europe-west3"
+  TASKS_QUEUE: "wordcount"
