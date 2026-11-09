@@ -1,4 +1,4 @@
 Flask
 gunicorn
-google-cloud-firestore
+google-cloud-datastore
 google-cloud-tasks
