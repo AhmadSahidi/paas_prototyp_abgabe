@@ -22,6 +22,10 @@ def test_not_found():
 def test_missing_text():
     assert requests.post(f"{BASE}/notes", json={}, timeout=30).status_code == 400
 
+def test_text_too_long():
+    # setzt die Standardgrenze von 1000 Zeichen voraus (MAX_TEXT_LENGTH)
+    assert requests.post(f"{BASE}/notes", json={"text": "x" * 1001}, timeout=30).status_code == 400
+
 def test_wordcount_task():
     note_id = requests.post(f"{BASE}/notes", json={"text": "a b c d"}, timeout=30).json()["id"]
     for _ in range(20):

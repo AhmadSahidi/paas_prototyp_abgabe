@@ -1,5 +1,14 @@
+import logging
+import os
+
 from flask import Flask, jsonify, request
 import storage, tasks
+
+logging.basicConfig(level=logging.INFO)
+log = logging.getLogger("notes")
+
+# Konfiguration aus der Umgebung des Dienstes (F5)
+MAX_TEXT_LENGTH = int(os.environ.get("MAX_TEXT_LENGTH", "1000"))
 
 app = Flask(__name__)
 
@@ -9,7 +18,10 @@ def create_note():
     text = str(data.get("text", "")).strip()
     if not text:
         return jsonify({"error": "text required"}), 400
+    if len(text) > MAX_TEXT_LENGTH:
+        return jsonify({"error": "text too long"}), 400
     note = storage.create_note(text)
+    log.info("note created id=%s", note["id"])
     tasks.enqueue_wordcount(note["id"])
     return jsonify(note), 201
 
@@ -28,4 +40,5 @@ def get_note(note_id):
 def run_wordcount():
     data = request.get_json(silent=True) or {}
     storage.set_wordcount(data.get("id"))
+    log.info("wordcount done id=%s", data.get("id"))
     return "", 204
