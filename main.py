@@ -41,4 +41,4 @@ def run_wordcount():
     data = request.get_json(silent=True) or {}
     storage.set_wordcount(data.get("id"))
     log.info("wordcount done id=%s", data.get("id"))
-    return "", 204
+    return "", 200
