@@ -1,34 +1,51 @@
+import os
 import uuid
- 
-from google.cloud import datastore
- 
-client = datastore.Client()
-KIND = "Note"
- 
- 
+from decimal import Decimal
+
+import boto3
+
+_table = boto3.resource(
+    "dynamodb", region_name=os.environ.get("AWS_REGION", "eu-central-1")
+).Table(os.environ.get("TABLE_NAME", "notes"))
+
+
+def _to_note(item):
+    # DynamoDB liefert Zahlen als Decimal; die Anwendung erwartet int
+    note = dict(item)
+    if isinstance(note.get("wordcount"), Decimal):
+        note["wordcount"] = int(note["wordcount"])
+    return note
+
+
 def create_note(text):
     note = {"id": str(uuid.uuid4()), "text": text, "status": "pending", "wordcount": None}
-    # "text" nicht indexieren: indexierte Texte sind in Datastore auf 1500 Byte begrenzt
-    entity = datastore.Entity(key=client.key(KIND, note["id"]), exclude_from_indexes=("text",))
-    entity.update(note)
-    client.put(entity)
+    _table.put_item(Item=note)
     return dict(note)
- 
- 
+
+
 def list_notes():
-    return [dict(entity) for entity in client.query(kind=KIND).fetch()]
- 
- 
+    items, kwargs = [], {}
+    while True:
+        page = _table.scan(**kwargs)
+        items.extend(page.get("Items", []))
+        if "LastEvaluatedKey" not in page:
+            return [_to_note(i) for i in items]
+        kwargs["ExclusiveStartKey"] = page["LastEvaluatedKey"]
+
+
 def get_note(note_id):
-    entity = client.get(client.key(KIND, note_id))
-    return dict(entity) if entity else None
- 
- 
+    item = _table.get_item(Key={"id": note_id}).get("Item")
+    return _to_note(item) if item else None
+
+
 def set_wordcount(note_id):
     if not note_id:
         return
-    entity = client.get(client.key(KIND, note_id))
-    if entity:
-        entity["wordcount"] = len(entity["text"].split())
-        entity["status"] = "done"
-        client.put(entity)
+    item = _table.get_item(Key={"id": note_id}).get("Item")
+    if item:
+        _table.update_item(
+            Key={"id": note_id},
+            UpdateExpression="SET wordcount = :w, #s = :s",
+            ExpressionAttributeNames={"#s": "status"},  # status ist in DynamoDB ein reserviertes Wort
+            ExpressionAttributeValues={":w": len(item["text"].split()), ":s": "done"},
+        )
