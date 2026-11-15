@@ -1,4 +1,5 @@
 Flask
 gunicorn
-google-cloud-datastore
-google-cloud-tasks
+azure-cosmos
+azure-storage-queue
+azure-identity

@@ -1,34 +1,43 @@
+import os
 import uuid
- 
-from google.cloud import datastore
- 
-client = datastore.Client()
-KIND = "Note"
- 
- 
+
+from azure.cosmos import CosmosClient
+from azure.cosmos.exceptions import CosmosResourceNotFoundError
+from azure.identity import DefaultAzureCredential
+
+client = CosmosClient(url=os.environ["COSMOS_ENDPOINT"], credential=DefaultAzureCredential())
+container = client.get_database_client(os.environ["COSMOS_DATABASE"]).get_container_client(os.environ["COSMOS_CONTAINER"])
+
+
+def _clean(item):
+    # Systemfelder von Cosmos DB (_rid, _etag, _ts ...) nicht nach außen geben
+    return {k: v for k, v in item.items() if not k.startswith("_")}
+
+
 def create_note(text):
     note = {"id": str(uuid.uuid4()), "text": text, "status": "pending", "wordcount": None}
-    # "text" nicht indexieren: indexierte Texte sind in Datastore auf 1500 Byte begrenzt
-    entity = datastore.Entity(key=client.key(KIND, note["id"]), exclude_from_indexes=("text",))
-    entity.update(note)
-    client.put(entity)
+    container.create_item(body=note)
     return dict(note)
- 
- 
+
+
 def list_notes():
-    return [dict(entity) for entity in client.query(kind=KIND).fetch()]
- 
- 
+    return [_clean(item) for item in container.read_all_items()]
+
+
 def get_note(note_id):
-    entity = client.get(client.key(KIND, note_id))
-    return dict(entity) if entity else None
- 
- 
+    try:
+        return _clean(container.read_item(item=note_id, partition_key=note_id))
+    except CosmosResourceNotFoundError:
+        return None
+
+
 def set_wordcount(note_id):
     if not note_id:
         return
-    entity = client.get(client.key(KIND, note_id))
-    if entity:
-        entity["wordcount"] = len(entity["text"].split())
-        entity["status"] = "done"
-        client.put(entity)
+    try:
+        item = container.read_item(item=note_id, partition_key=note_id)
+    except CosmosResourceNotFoundError:
+        return
+    item["wordcount"] = len(item["text"].split())
+    item["status"] = "done"
+    container.replace_item(item=note_id, body=item)

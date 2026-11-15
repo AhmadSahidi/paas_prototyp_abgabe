@@ -1,31 +1,22 @@
 import json
 import os
- 
-from google.cloud import tasks_v2
- 
+
+from azure.identity import DefaultAzureCredential
+from azure.storage.queue import QueueServiceClient
+
 _client = None
- 
- 
+
+
 def _get_client():
     # erst beim ersten Aufruf anlegen, damit der Import auch lokal ohne Zugangsdaten klappt
     global _client
     if _client is None:
-        _client = tasks_v2.CloudTasksClient()
+        _client = QueueServiceClient(account_url=os.environ["QUEUE_ACCOUNT_URL"],
+                                     credential=DefaultAzureCredential())
     return _client
- 
- 
+
+
 def enqueue_wordcount(note_id):
     client = _get_client()
-    parent = client.queue_path(os.environ["GOOGLE_CLOUD_PROJECT"],
-                               os.environ["TASKS_LOCATION"],
-                               os.environ["TASKS_QUEUE"])
-    task = {
-        "app_engine_http_request": {
-            "http_method": tasks_v2.HttpMethod.POST,
-            "relative_uri": "/tasks/wordcount",
-            "headers": {"Content-Type": "application/json"},
-            "body": json.dumps({"id": note_id}).encode(),
-        }
-    }
-    client.create_task(parent=parent, task=task)
- 
+    queue_client = client.get_queue_client(os.environ["QUEUE_NAME"])
+    queue_client.send_message(json.dumps({"id": note_id}))
