@@ -8,7 +8,6 @@ _client = None
 
 
 def _get_client():
-    # erst beim ersten Aufruf anlegen, damit der Import auch lokal ohne Zugangsdaten klappt
     global _client
     if _client is None:
         _client = QueueServiceClient(account_url=os.environ["QUEUE_ACCOUNT_URL"],

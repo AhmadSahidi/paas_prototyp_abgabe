@@ -10,7 +10,6 @@ container = client.get_database_client(os.environ["COSMOS_DATABASE"]).get_contai
 
 
 def _clean(item):
-    # Systemfelder von Cosmos DB (_rid, _etag, _ts ...) nicht nach außen geben
     return {k: v for k, v in item.items() if not k.startswith("_")}
 
 
