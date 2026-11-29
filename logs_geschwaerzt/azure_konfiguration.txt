@@ -1,0 +1,165 @@
+Zeit
+----------------------------
+2026-11-15T17:00:18.2310258Z
+[
+  {
+    "name": "SCM_DO_BUILD_DURING_DEPLOYMENT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "MAX_TEXT_LENGTH",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_ENDPOINT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_DATABASE",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_CONTAINER",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "QUEUE_ACCOUNT_URL",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "QUEUE_NAME",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITE_SKIP_RUNNING_KUDUAGENT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITE_HTTPLOGGING_RETENTION_DAYS",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITES_ENABLE_APP_SERVICE_STORAGE",
+    "slotSetting": false,
+    "value": null
+  }
+]
+appsettings: 3.3032152 s
+......                                                                   [100%]
+6 passed in 11.63s
+Zeit
+----------------------------
+2026-11-15T17:00:18.2310258Z
+[
+  {
+    "name": "SCM_DO_BUILD_DURING_DEPLOYMENT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "MAX_TEXT_LENGTH",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_ENDPOINT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_DATABASE",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_CONTAINER",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "QUEUE_ACCOUNT_URL",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "QUEUE_NAME",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITE_SKIP_RUNNING_KUDUAGENT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITE_HTTPLOGGING_RETENTION_DAYS",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITES_ENABLE_APP_SERVICE_STORAGE",
+    "slotSetting": false,
+    "value": null
+  }
+]
+[
+  {
+    "name": "SCM_DO_BUILD_DURING_DEPLOYMENT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "MAX_TEXT_LENGTH",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_ENDPOINT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_DATABASE",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "COSMOS_CONTAINER",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "QUEUE_ACCOUNT_URL",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "QUEUE_NAME",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITE_SKIP_RUNNING_KUDUAGENT",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITE_HTTPLOGGING_RETENTION_DAYS",
+    "slotSetting": false,
+    "value": null
+  },
+  {
+    "name": "WEBSITES_ENABLE_APP_SERVICE_STORAGE",
+    "slotSetting": false,
+    "value": null
+  }
+]

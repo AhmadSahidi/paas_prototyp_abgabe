@@ -1,0 +1,48 @@
+az : WARNING: 2026-11-15T16:10:21  Welcome, you are now connected to log-streaming service.
+In Zeile:1 Zeichen:1
++ az webapp log tail --name $APP --resource-group $RG 2>&1 | Tee-Object ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: 2026-1...eaming service.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: Starting Log Tail -n 10 of existing logs ----
+/appsvctmp/volatile/logs/runtime/container.log 
+WARNING: 2026-11-15T16:00:19.4534835Z     'Cache-Control': 'no-store, no-cache'
+2026-11-15T16:00:19.4534845Z     'Pragma': 'no-cache'
+2026-11-15T16:00:19.4534856Z     'x-ms-aad-applied-role-assignment': 'REDACTED'
+2026-11-15T16:00:19.4534867Z     'x-ms-max-media-storage-usage-mb': '2048'
+2026-11-15T16:00:19.4534879Z     'x-ms-media-storage-usage-mb': '0'
+2026-11-15T16:00:19.4534890Z     'x-ms-databaseaccount-consumed-mb': 'REDACTED'
+2026-11-15T16:00:19.4534900Z     'x-ms-databaseaccount-reserved-mb': 'REDACTED'
+2026-11-15T16:00:19.4534924Z     'x-ms-databaseaccount-provisioned-mb': 'REDACTED'
+2026-11-15T16:00:19.4534936Z     'Strict-Transport-Security': 'max-age=31536000'
+2026-11-15T16:00:19.4534948Z     'Content-Location': 'https://<COSMOS-KONTO>-<KONTO>.documents.azure.com/'
+Ending Log Tail of existing logs ---
+Starting Live Log Stream ---
+WARNING: 2026-11-15T16:10:51.9307085Z    _____                               
+2026-11-15T16:10:51.9506311Z   /  _  \ __________ _________   ____  
+2026-11-15T16:10:51.9506482Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-11-15T16:10:51.9506548Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-11-15T16:10:51.9506565Z \____|__  /_____ \____/ |__|    \___  >
+2026-11-15T16:10:51.9506585Z         \/      \/                  \/ 
+2026-11-15T16:10:51.9506602Z A P P   S E R V I C E   O N   L I N U X
+2026-11-15T16:10:51.9506615Z 
+2026-11-15T16:10:51.9506644Z Documentation     : https://aka.ms/webapp-linux
+2026-11-15T16:10:51.9506662Z Python quickstart : https://aka.ms/python-qs
+2026-11-15T16:10:51.9506694Z Python version    : 3.12.16
+2026-11-15T16:10:51.9506713Z Instance name     : lw0sdlwk0002N7
+2026-11-15T16:10:51.9506737Z Instance id       : ff658300eddad1c3f077dd4a34ab735ddc289731a761d2fed0aed11557821f2c
+2026-11-15T16:10:51.9506751Z 
+2026-11-15T16:10:51.9506764Z App port          : 8000
+2026-11-15T16:10:51.9506779Z Port selected by  : Default for this image
+2026-11-15T16:10:51.9506796Z (Learn more about the PORT appsetting https://aka.ms/webapp-python-settings)
+2026-11-15T16:10:51.9506827Z 
+2026-11-15T16:10:51.9506843Z Note: Any data outside '/home' is not persisted
+2026-11-15T16:10:51.9506858Z 
+2026-11-15T16:10:51.9506884Z ????????????????????????????????????????????????????????????????
+2026-11-15T16:10:51.9506903Z  Run 'apphelp' for available commands and aliases.
+2026-11-15T16:10:51.9506919Z  Run 'install-nettools' to install networking utilities.
+2026-11-15T16:10:51.9506943Z ????????????????????????????????????????????????????????????????
+WARNING: 2026-11-15T16:10:57.8708285Z Starting OpenBSD Secure Shell server: sshd.
+2026-11-15T16:10:57.8999791Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-11-15T16:10:57.9693015Z Updating certificates in /etc/ssl/certs...

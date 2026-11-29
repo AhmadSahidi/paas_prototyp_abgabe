@@ -1,0 +1,129 @@
+2026-11-15T16:53:23  Fetching changes.
+2026-11-15T16:53:23    Starting  LocalZipHandler
+2026-11-15T16:53:23    Cleaning up temp folders from previous zip deployments and extracting pushed zip file /tmp/zipdeploy/<ID>.zip (0.01 MB) to /tmp/zipdeploy/extracted
+2026-11-15T16:53:27  Updating submodules.
+2026-11-15T16:53:27  Preparing deployment for commit id 'b149a2df-7'.
+2026-11-15T16:53:27  PreDeployment: context.CleanOutputPath False
+2026-11-15T16:53:27  PreDeployment: context.OutputPath /home/site/wwwroot
+2026-11-15T16:53:28  Repository path is /tmp/zipdeploy/extracted
+2026-11-15T16:53:28  Running oryx build...
+2026-11-15T16:53:28    Command: oryx build /tmp/zipdeploy/extracted -o /home/site/wwwroot --platform python --platform-version 3.12 -p virtualenv_name=antenv --log-file /tmp/build-debug.log  -i /tmp/8df4338f884471b --compress-destination-dir --dependency-resolution-output-dir '/home/site/deployments/<ID>/dependency-resolution' | tee /tmp/oryx-build.log
+2026-11-15T16:53:29    Operation performed by Microsoft Oryx, https://github.com/Microsoft/Oryx
+2026-11-15T16:53:29    You can report issues at https://github.com/Microsoft/Oryx/issues
+2026-11-15T16:53:29    
+2026-11-15T16:53:29    Oryx Version: 0.2.20261027.2+7d151c179c42733038d1f2fdc2573f076fa61d1c, Commit: 7d151c179c42733038d1f2fdc2573f076fa61d1c, ReleaseTagName: 20261027.2
+2026-11-15T16:53:29    
+2026-11-15T16:53:29    Build Operation ID: 96284721cc4d0e67
+2026-11-15T16:53:30    Repository Commit : <ID>
+2026-11-15T16:53:30    OS Type           : bookworm
+2026-11-15T16:53:30    Image Type        : githubactions
+2026-11-15T16:53:30    
+2026-11-15T16:53:30    Primary SDK Storage URL: https://oryx-cdn.microsoft.io
+2026-11-15T16:53:30    Backup SDK Storage URL: 
+2026-11-15T16:53:30    ACR SDK Registry URL: https://mcr.microsoft.com
+2026-11-15T16:53:30    SDK provider status:
+2026-11-15T16:53:30      External ACR SDK provider: Enabled
+2026-11-15T16:53:30      External SDK provider: Disabled
+2026-11-15T16:53:30      Direct ACR SDK provider: Enabled
+2026-11-15T16:53:30      Blob SDK provider: Disabled
+2026-11-15T16:53:30    External ACR SDK provider is enabled. Only using user-specified platform: python
+2026-11-15T16:53:30    Detecting platforms...
+2026-11-15T16:53:30    External ACR provider resolved version '3.12.16' for python.
+2026-11-15T16:53:30    Version resolved using external ACR SDK provider.
+2026-11-15T16:53:30    Detected following platforms:
+2026-11-15T16:53:30      python: 3.12.16
+2026-11-15T16:53:31    
+2026-11-15T16:53:31    Using intermediate directory '/tmp/8df4338f884471b'.
+2026-11-15T16:53:31    
+2026-11-15T16:53:31    Copying files to the intermediate directory...
+2026-11-15T16:53:31    Copying files to intermediate directory done in 0 sec(s).
+2026-11-15T16:53:31    
+2026-11-15T16:53:31    Source directory     : /tmp/8df4338f884471b
+2026-11-15T16:53:31    Destination directory: /home/site/wwwroot
+2026-11-15T16:53:31    
+2026-11-15T16:53:31    Running build script snippets...
+2026-11-15T16:53:31    Python Version: /tmp/oryx/platforms/python/3.12.16/bin/python3.12
+2026-11-15T16:53:31    Creating directory for command manifest file if it does not exist
+2026-11-15T16:53:31    Removing existing manifest file
+2026-11-15T16:53:31    Python Virtual Environment: antenv
+2026-11-15T16:53:31    Creating virtual environment...
+2026-11-15T16:53:31    Executing: /tmp/oryx/platforms/python/3.12.16/bin/python3.12 -m venv antenv --copies --system-site-packages
+2026-11-15T16:53:42    Activating virtual environment...
+2026-11-15T16:53:42    Fast build is enabled
+2026-11-15T16:53:42    Installing uv...
+2026-11-15T16:53:44    Collecting uv
+2026-11-15T16:53:44      Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+2026-11-15T16:53:44    Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.4 MB)
+2026-11-15T16:53:45    Installing collected packages: uv
+2026-11-15T16:53:46    Successfully installed uv-0.13.8
+2026-11-15T16:53:46    
+2026-11-15T16:53:46    [notice] A new release of pip is available: 25.0.1 -> 26.3
+2026-11-15T16:53:46    [notice] To update, run: pip install --upgrade pip
+2026-11-15T16:53:47    Oryx dependency resolution done in 5 sec(s).
+2026-11-15T16:53:47    uv is already installed, skipping installation...
+2026-11-15T16:53:47    Running uv pip install...
+2026-11-15T16:53:53    Using Python 3.12.16 environment at: antenv
+2026-11-15T16:53:54    Resolved 25 packages in 50ms
+2026-11-15T16:53:54    Installed 25 packages in 180ms
+2026-11-15T16:53:54    Bytecode compiled 790 files in 5.78s
+2026-11-15T16:53:54     + azure-core==1.41.0
+2026-11-15T16:53:54     + azure-cosmos==4.17.1
+2026-11-15T16:53:54     + azure-identity==1.27.0
+2026-11-15T16:53:54     + azure-storage-queue==12.18.1
+2026-11-15T16:53:54     + blinker==1.9.0
+2026-11-15T16:53:54     + certifi==2026.10.23
+2026-11-15T16:53:54     + cffi==2.1.1
+2026-11-15T16:53:54     + charset-normalizer==3.5.2
+2026-11-15T16:53:54     + click==8.5.1
+2026-11-15T16:53:54     + cryptography==50.0.2
+2026-11-15T16:53:54     + flask==3.1.3
+2026-11-15T16:53:54     + gunicorn==27.0.1
+2026-11-15T16:53:54     + idna==3.20
+2026-11-15T16:53:54     + isodate==0.7.2
+2026-11-15T16:53:54     + itsdangerous==2.2.0
+2026-11-15T16:53:54     + jinja2==3.1.6
+2026-11-15T16:53:54     + markupsafe==3.0.4
+2026-11-15T16:53:54     + msal==1.39.0
+2026-11-15T16:53:54     + msal-extensions==1.3.1
+2026-11-15T16:53:55     + pycparser==3.12
+2026-11-15T16:53:55     + pyjwt==2.15.1
+2026-11-15T16:53:55     + requests==2.34.2
+2026-11-15T16:53:55     + typing-extensions==4.16.0
+2026-11-15T16:53:55     + urllib3==2.8.0
+2026-11-15T16:53:55     + werkzeug==3.1.9
+2026-11-15T16:53:55    uv pip install done in 6 sec(s).
+2026-11-15T16:53:55    Oryx dependency resolution artifacts written to '/home/site/deployments/<ID>/dependency-resolution'.
+2026-11-15T16:53:55    Not a vso image, so not writing build commands
+2026-11-15T16:53:55    
+2026-11-15T16:53:55    Copying 'requirements.txt' to destination directory...
+2026-11-15T16:53:55    Done copying requirements.txt to destination directory.
+2026-11-15T16:53:55    Build script snippets done in 23 sec(s).
+2026-11-15T16:53:55    Preparing output...
+2026-11-15T16:53:55    Compressing source directory directly to destination (optimized path)...
+2026-11-15T16:53:55    Using zstd for compression
+2026-11-15T16:53:58    Copied the compressed output to '/home/site/wwwroot'
+2026-11-15T16:53:58    Direct compression with zstd done in 4 sec(s).
+2026-11-15T16:53:58    
+2026-11-15T16:53:58    Removing existing manifest file
+2026-11-15T16:53:58    Creating a manifest file...
+2026-11-15T16:53:58    Manifest file created.
+2026-11-15T16:53:58    Generating .ostype from DEBIAN_FLAVOR environment variable.
+2026-11-15T16:53:58    
+2026-11-15T16:53:58    Total execution done in 27 sec(s).
+2026-11-15T16:54:00  ----------------------
+2026-11-15T16:54:00  Secure Build
+2026-11-15T16:54:00  ----------------------
+2026-11-15T16:54:01  To review Secure Build assessment  visit https://<APP-NAME>.scm.azurewebsites.net/securebuild
+2026-11-15T16:54:01  Running post deployment command(s)...
+2026-11-15T16:54:01  
+2026-11-15T16:54:01  Generating summary of Oryx build
+2026-11-15T16:54:01  Parsing the build logs
+2026-11-15T16:54:01  Found 0 issue(s)
+2026-11-15T16:54:02  
+2026-11-15T16:54:02  Build Summary :
+2026-11-15T16:54:02  ===============
+2026-11-15T16:54:02  Errors (0)
+2026-11-15T16:54:03  Warnings (0)
+2026-11-15T16:54:03  
+2026-11-15T16:54:03  Triggering container recycle for OneDeploy by adding/updating restartTrigger.txt to the site root path
+2026-11-15T16:54:03  Deployment successful. deployer = OneDeploy deploymentPath = OneDeploy

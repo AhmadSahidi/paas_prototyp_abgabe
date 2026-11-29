@@ -1,0 +1,22 @@
+.....F                                                                   [100%]
+================================== FAILURES ===================================
+_____________________________ test_wordcount_task _____________________________
+
+    def test_wordcount_task():
+        note_id = requests.post(f"{BASE}/notes", json={"text": "a b c d"}, timeout=30).json()["id"]
+        for _ in range(20):
+            note = requests.get(f"{BASE}/notes/{note_id}", timeout=30).json()
+            if note["status"] == "done":
+                assert note["wordcount"] == 4
+                return
+            time.sleep(1)
+>       assert False, "Task wurde nicht abgeschlossen"
+E       AssertionError: Task wurde nicht abgeschlossen
+E       assert False
+
+smoke_test.py:37: AssertionError
+=========================== short test summary info ===========================
+FAILED smoke_test.py::test_wordcount_task - AssertionError: Task wurde nicht ...
+1 failed, 5 passed in 36.48s
+......                                                                   [100%]
+6 passed in 8.22s

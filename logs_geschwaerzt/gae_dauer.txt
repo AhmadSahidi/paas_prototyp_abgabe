@@ -1,0 +1,216 @@
+python.exe : Services to deploy:
+In C:\Users\<BENUTZER>\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.ps1:120 Zeichen:3
++   & "$exe_path" $run_args_array
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Services to deploy::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+descriptor:                  [C:\Users\<BENUTZER>\Desktop\prototyp\app.yaml]
+source:                      [C:\Users\<BENUTZER>\Desktop\prototyp]
+target project:              [<GOOGLE-PROJEKT>]
+target service:              [default]
+target version:              [20261112t155547]
+target url:                  [https://<PROJEKT>.ey.r.appspot.com]
+target service account:      [<GOOGLE-PROJEKT>@appspot.gserviceaccount.com]
+
+
+Beginning deployment of service [default]...
+#============================================================#
+#= Uploading 2 files to Google Cloud Storage                =#
+#============================================================#
+File upload done.
+Waiting for operation [apps/<GOOGLE-PROJEKT>/operations/operation-1794495348281-6601581c91139-44fa7936-c0bdc1ea] to complete...
+.............................................................................................................................................................................
+...............................................................................................done.
+python.exe : Services to deploy:
+In C:\Users\<BENUTZER>\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.ps1:120 Zeichen:3
++   & "$exe_path" $run_args_array
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Services to deploy::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+descriptor:                  [C:\Users\<BENUTZER>\Desktop\prototyp\app.yaml]
+source:                      [C:\Users\<BENUTZER>\Desktop\prototyp]
+target project:              [<GOOGLE-PROJEKT>]
+target service:              [default]
+target version:              [20261112t155647]
+target url:                  [https://<PROJEKT>.ey.r.appspot.com]
+target service account:      [<GOOGLE-PROJEKT>@appspot.gserviceaccount.com]
+
+
+Beginning deployment of service [default]...
+#============================================================#
+#= Uploading 0 files to Google Cloud Storage                =#
+#============================================================#
+File upload done.
+Waiting for operation [apps/<GOOGLE-PROJEKT>/operations/operation-1794495408203-66015855b67b8-591f0073-b80bec95] to complete...
+python.exe : Services to deploy:
+In C:\Users\<BENUTZER>\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.ps1:120 Zeichen:3
++   & "$exe_path" $run_args_array
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Services to deploy::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+descriptor:                  [C:\Users\<BENUTZER>\Desktop\prototyp\app.yaml]
+source:                      [C:\Users\<BENUTZER>\Desktop\prototyp]
+target project:              [<GOOGLE-PROJEKT>]
+target service:              [default]
+target version:              [20261112t155715]
+target url:                  [https://<PROJEKT>.ey.r.appspot.com]
+target service account:      [<GOOGLE-PROJEKT>@appspot.gserviceaccount.com]
+
+
+Beginning deployment of service [default]...
+#============================================================#
+#= Uploading 0 files to Google Cloud Storage                =#
+#============================================================#
+File upload done.
+Waiting for operation [apps/<GOOGLE-PROJEKT>/operations/operation-1794495436637-66015870d4448-13b6a093-a1f45694] to complete...
+SERVICE  VERSION.ID       TRAFFIC_SPLIT  LAST_DEPLOYED              SERVING_STATUS
+default  20261109t142543  0.00           2026-11-09T14:26:51+01:00  SERVING
+default  20261109t143222  1.00           2026-11-09T14:33:02+01:00  SERVING
+default  20261112t155547  0.00           2026-11-12T15:56:31+01:00  SERVING
+default  20261112t155647  0.00           2026-11-12T15:57:24+01:00  SERVING
+default  20261112t155715  0.00           2026-11-12T15:57:59+01:00  SERVING
+python.exe : Services to deploy:
+In C:\Users\<BENUTZER>\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.ps1:120 Zeichen:3
++   & "$exe_path" $run_args_array
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Services to deploy::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+descriptor:                  [C:\Users\<BENUTZER>\Desktop\prototyp\app.yaml]
+source:                      [C:\Users\<BENUTZER>\Desktop\prototyp]
+target project:              [<GOOGLE-PROJEKT>]
+target service:              [default]
+target version:              [20261112t155839]
+target url:                  [https://<PROJEKT>.ey.r.appspot.com]
+target service account:      [<GOOGLE-PROJEKT>@appspot.gserviceaccount.com]
+
+
+Beginning deployment of service [default]...
+#============================================================#
+#= Uploading 0 files to Google Cloud Storage                =#
+#============================================================#
+File upload done.
+Waiting for operation [apps/<GOOGLE-PROJEKT>/operations/operation-1794495520272-660158c097114-678d0421-a466d4c0] to complete...
+.............................................................................................................................................................................
+.....................................................................done.
+Setting traffic split for service [default]...
+....................................done.
+Deployed service [default] to [https://<PROJEKT>.ey.r.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s default
+
+To view your application in the web browser run:
+  $ gcloud app browse
+Deployment-Dauer: 57.6711062 s
+python.exe : Services to deploy:
+In C:\Users\<BENUTZER>\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.ps1:120 Zeichen:3
++   & "$exe_path" $run_args_array
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Services to deploy::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+descriptor:                  [C:\Users\<BENUTZER>\Desktop\prototyp\app.yaml]
+source:                      [C:\Users\<BENUTZER>\Desktop\prototyp]
+target project:              [<GOOGLE-PROJEKT>]
+target service:              [default]
+target version:              [20261112t160327]
+target url:                  [https://<PROJEKT>.ey.r.appspot.com]
+target service account:      [<GOOGLE-PROJEKT>@appspot.gserviceaccount.com]
+
+
+Beginning deployment of service [default]...
+#============================================================#
+#= Uploading 0 files to Google Cloud Storage                =#
+#============================================================#
+File upload done.
+Waiting for operation [apps/<GOOGLE-PROJEKT>/operations/operation-1794495808217-660159d332340-cdbddb29-df6d042b] to complete...
+.............................................................................................................................................................................
+.......................................done.
+Setting traffic split for service [default]...
+....................................done.
+Deployed service [default] to [https://<PROJEKT>.ey.r.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s default
+
+To view your application in the web browser run:
+  $ gcloud app browse
+Deployment-Dauer: 51.7030492 s
+python.exe : Services to deploy:
+In C:\Users\<BENUTZER>\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.ps1:120 Zeichen:3
++   & "$exe_path" $run_args_array
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Services to deploy::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+descriptor:                  [C:\Users\<BENUTZER>\Desktop\prototyp\app.yaml]
+source:                      [C:\Users\<BENUTZER>\Desktop\prototyp]
+target project:              [<GOOGLE-PROJEKT>]
+target service:              [default]
+target version:              [20261112t160437]
+target url:                  [https://<PROJEKT>.ey.r.appspot.com]
+target service account:      [<GOOGLE-PROJEKT>@appspot.gserviceaccount.com]
+
+
+Beginning deployment of service [default]...
+#============================================================#
+#= Uploading 0 files to Google Cloud Storage                =#
+#============================================================#
+File upload done.
+Waiting for operation [apps/<GOOGLE-PROJEKT>/operations/operation-1794495877983-66015a15bab20-ca5a2600-546ce0b0] to complete...
+.............................................................................................................................................................................
+.....................................................................done.
+Setting traffic split for service [default]...
+....................................done.
+Deployed service [default] to [https://<PROJEKT>.ey.r.appspot.com]
+
+You can stream logs from the command line by running:
+  $ gcloud app logs tail -s default
+
+To view your application in the web browser run:
+  $ gcloud app browse
+Deployment-Dauer: 57.4540949 s
+SERVICE  VERSION.ID       TRAFFIC_SPLIT  LAST_DEPLOYED              SERVING_STATUS
+default  20261109t142543  0.00           2026-11-09T14:26:51+01:00  SERVING
+default  20261109t143222  0.00           2026-11-09T14:33:02+01:00  SERVING
+default  20261112t155547  0.00           2026-11-12T15:56:31+01:00  SERVING
+default  20261112t155647  0.00           2026-11-12T15:57:24+01:00  SERVING
+default  20261112t155715  0.00           2026-11-12T15:57:59+01:00  SERVING
+default  20261112t155839  0.00           2026-11-12T15:59:19+01:00  SERVING
+default  20261112t160327  0.00           2026-11-12T16:04:01+01:00  SERVING
+default  20261112t160437  1.00           2026-11-12T16:05:14+01:00  SERVING
+python.exe : Deleting the following versions:
+In C:\Users\<BENUTZER>\AppData\Local\Google\Cloud SDK\google-cloud-sdk\bin\gcloud.ps1:120 Zeichen:3
++   & "$exe_path" $run_args_array
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Deleting the following versions::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ - <GOOGLE-PROJEKT>/default/20261109t142543
+ - <GOOGLE-PROJEKT>/default/20261112t155547
+ - <GOOGLE-PROJEKT>/default/20261112t155647
+ - <GOOGLE-PROJEKT>/default/20261112t155715
+ - <GOOGLE-PROJEKT>/default/20261112t155839
+ - <GOOGLE-PROJEKT>/default/20261112t160327
+Deleting [default/20261109t142543]...
+......done.
+Deleting [default/20261112t155547]...
+......done.
+Deleting [default/20261112t155647]...
+......done.
+Deleting [default/20261112t155715]...
+......done.
+Deleting [default/20261112t155839]...
+......done.
+Deleting [default/20261112t160327]...
+.....done.

@@ -1,0 +1,12 @@
+Name                                 Value
+-----------------------------------  -------------------------------------------------
+SCM_DO_BUILD_DURING_DEPLOYMENT       true
+MAX_TEXT_LENGTH                      1000
+COSMOS_ENDPOINT                      https://<COSMOS-KONTO>.documents.azure.com:443/
+COSMOS_DATABASE                      notesdb
+COSMOS_CONTAINER                     notes
+QUEUE_ACCOUNT_URL                    https://<SPEICHERKONTO>.queue.core.windows.net
+QUEUE_NAME                           wordcount
+WEBSITE_SKIP_RUNNING_KUDUAGENT       false
+WEBSITE_HTTPLOGGING_RETENTION_DAYS   3
+WEBSITES_ENABLE_APP_SERVICE_STORAGE  true

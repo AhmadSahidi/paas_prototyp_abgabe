@@ -1,0 +1,23 @@
+
+logs\azure_weblogs\LogFiles\StartupLogs\2026_11_15_lw0sdlwk0002N7_success.log:4742:2026-11-15T16:59:32.5472570+00:00 ContainerStream: INFO:notes:wordcount done 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\2026_11_15_lw0sdlwk0002N7_success.log:4853:2026-11-15T16:59:32.6430720+00:00 ContainerStream: INFO:notes:wordcount done 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\2026_11_15_lw0sdlwk0002N7_success.log:4908:2026-11-15T16:59:34.0123578+00:00 ContainerStream: INFO:notes:note created 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\2026_11_15_lw0sdlwk0002N7_success.log:6100:2026-11-15T17:00:19.9906444+00:00 ContainerStream: INFO:notes:wordcount done 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:109:2026-11-15T17:12:38.8133862Z INFO:notes:note created 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:203:2026-11-15T17:12:40.1066480Z INFO:notes:note created 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:478:2026-11-15T17:12:43.7213823Z INFO:notes:note created 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:814:2026-11-15T17:12:49.1849972Z INFO:notes:wordcount done 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:921:2026-11-15T17:12:49.2769921Z INFO:notes:wordcount done 
+id=<ID>
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:1032:2026-11-15T17:12:49.3914456Z INFO:notes:wordcount done 
+id=<ID>
+
+
