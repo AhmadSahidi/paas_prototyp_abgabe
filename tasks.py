@@ -7,6 +7,7 @@ _client = None
  
  
 def _get_client():
+# Der Client entsteht erst beim ersten Aufruf, so klappt der Import auch ohne Zugangsdaten
     global _client
     if _client is None:
         _client = tasks_v2.CloudTasksClient()
