@@ -1,0 +1,5 @@
+<step title="Incoming Request" date="2026-11-15T16:10:21.668" instance="ff6583" url="/logstream" method="GET" type="request" pid="881,1,17" Host="<APP-NAME>.scm.azurewebsites.net" User-Agent="AZURECLI/2.92.0 (MSI)" Accept-Encoding="identity" Authorization="Bea..." x-ms-client-request-id="<ID>" X-ARR-LOG-ID="<ID>" CLIENT-IP="<IP>:4448" X-SITE-DEPLOYMENT-ID="<APP-NAME>" WAS-DEFAULT-HOSTNAME="<APP-NAME>.scm.azurewebsites.net" X-Forwarded-Proto="https" X-AppService-Proto="https" X-Forwarded-TlsVersion="1.3" X-WAWS-Unencoded-URL="/logstream" X-Client-IP="<IP>" X-Client-Port="4448" >
+  <step title="LogStreamHandlerMiddleware.Invoke" date="2026-11-15T16:10:21.727" /><!-- duration: 161ms -->
+  <step title="Error occurred" date="2026-11-15T16:11:22.034" type="error" text="LogStreamManager: ProcessRequest end" /><!-- duration: 61ms -->
+  <step title="Outgoing response" date="2026-11-15T16:11:22.183" type="response" statusCode="200" statusText="OK" /><!-- duration: 12ms -->
+</step><!-- duration: 60567ms -->

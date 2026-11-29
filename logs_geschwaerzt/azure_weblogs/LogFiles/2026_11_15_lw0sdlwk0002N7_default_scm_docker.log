@@ -1,0 +1,1126 @@
+2026-11-15T16:10:31.3074179Z     __ __          __      __    _ __     
+2026-11-15T16:10:31.3075257Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-11-15T16:10:31.3075286Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-11-15T16:10:31.3075299Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-11-15T16:10:31.3075313Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-11-15T16:10:31.3075326Z 
+2026-11-15T16:10:31.3075343Z                                           
+2026-11-15T16:10:31.3075356Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-11-15T16:10:31.3075382Z 
+2026-11-15T16:10:31.3075395Z Documentation: http://aka.ms/webapp-linux
+2026-11-15T16:10:31.3075407Z Kudu Version : 20261028.4
+2026-11-15T16:10:31.3075420Z Commit       : ba8c3afbea2152999ddfb4d0bc584b7930f0c635
+2026-11-15T16:10:31.3075432Z Instance Name: lw0sdlwk0002N7
+2026-11-15T16:10:31.3075447Z Instance Id  : ff658300eddad1c3f077dd4a34ab735ddc289731a761d2fed0aed11557821f2c
+2026-11-15T16:10:31.3075458Z 
+2026-11-15T16:10:32.4451514Z chown: changing ownership of '/temp': Operation not permitted
+2026-11-15T16:10:32.4651504Z chmod: changing permissions of '/temp': Operation not permitted
+2026-11-15T16:10:40.1070359Z Restarting OpenBSD Secure Shell server: sshd.
+2026-11-15T16:10:40.3873845Z node not running, starting node /opt/webssh/index.js
+2026-11-15T16:10:58.5392809Z Sun Nov 15 16:10:58 UTC 2026 running .net core
+2026-11-15T16:11:01.8884274Z log4net:ERROR Could not create Appender [RollingLogFileAppender] of type [log4net.Appender.RollingFileAppender,log4net]. Reported error follows.
+2026-11-15T16:11:02.1452398Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T16:11:02.1455730Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T16:11:02.1455847Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T16:11:02.1455897Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T16:11:02.1455915Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T16:11:02.1459108Z log4net:ERROR Appender named [RollingLogFileAppender] not found.
+2026-11-15T16:11:02.4268963Z log4net:ERROR Could not create Appender [DeploymentLogAppender] of type [log4net.Appender.RollingFileAppender]. Reported error follows.
+2026-11-15T16:11:02.4269322Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T16:11:02.4269347Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T16:11:02.4269473Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T16:11:02.4269491Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T16:11:02.4269509Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T16:11:02.4269526Z log4net:ERROR Appender named [DeploymentLogAppender] not found.
+2026-11-15T16:11:04.1973625Z Startup : 04.11.04.165348
+2026-11-15T16:11:04.4961975Z Configure Services : 04.11.04.496058
+2026-11-15T16:11:06.2930177Z Configure : 04.11.06.292826
+2026-11-15T16:11:08.0061157Z Setting Up Routes : 04.11.08.005999
+2026-11-15T16:11:08.0947307Z Exiting Configure : 04.11.08.094622
+2026-11-15T16:11:08.8739799Z Hosting environment: Production
+2026-11-15T16:11:08.8819512Z Content root path: /opt/Kudu
+2026-11-15T16:11:08.8826189Z Now listening on: http://<IP>:8181
+2026-11-15T16:11:08.8830257Z Application started. Press Ctrl+C to shut down.
+2026-11-15T16:20:24.6023646Z     __ __          __      __    _ __     
+2026-11-15T16:20:24.6024465Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-11-15T16:20:24.6024489Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-11-15T16:20:24.6024502Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-11-15T16:20:24.6024516Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-11-15T16:20:24.6024530Z 
+2026-11-15T16:20:24.6024547Z                                           
+2026-11-15T16:20:24.6024559Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-11-15T16:20:24.6024584Z 
+2026-11-15T16:20:24.6024598Z Documentation: http://aka.ms/webapp-linux
+2026-11-15T16:20:24.6024610Z Kudu Version : 20261028.4
+2026-11-15T16:20:24.6024624Z Commit       : ba8c3afbea2152999ddfb4d0bc584b7930f0c635
+2026-11-15T16:20:24.6024637Z Instance Name: lw0sdlwk0002N7
+2026-11-15T16:20:24.6024653Z Instance Id  : ff658300eddad1c3f077dd4a34ab735ddc289731a761d2fed0aed11557821f2c
+2026-11-15T16:20:24.6024665Z 
+2026-11-15T16:20:25.4828944Z chown: changing ownership of '/temp': Operation not permitted
+2026-11-15T16:20:25.5029156Z chmod: changing permissions of '/temp': Operation not permitted
+2026-11-15T16:20:34.8723980Z Restarting OpenBSD Secure Shell server: sshd.
+2026-11-15T16:20:35.1046535Z node not running, starting node /opt/webssh/index.js
+2026-11-15T16:20:54.0454781Z Sun Nov 15 16:20:54 UTC 2026 running .net core
+2026-11-15T16:20:56.8113455Z log4net:ERROR Could not create Appender [RollingLogFileAppender] of type [log4net.Appender.RollingFileAppender,log4net]. Reported error follows.
+2026-11-15T16:20:56.9320340Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T16:20:56.9390765Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T16:20:56.9390827Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T16:20:56.9390872Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T16:20:56.9390892Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T16:20:56.9392758Z log4net:ERROR Appender named [RollingLogFileAppender] not found.
+2026-11-15T16:20:57.0041264Z log4net:ERROR Could not create Appender [DeploymentLogAppender] of type [log4net.Appender.RollingFileAppender]. Reported error follows.
+2026-11-15T16:20:57.0044109Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T16:20:57.0044373Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T16:20:57.0044396Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T16:20:57.0044412Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T16:20:57.0044556Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T16:20:57.0045158Z log4net:ERROR Appender named [DeploymentLogAppender] not found.
+2026-11-15T16:20:57.8791973Z Startup : 04.20.57.849432
+2026-11-15T16:20:58.0167100Z Configure Services : 04.20.58.009048
+2026-11-15T16:21:00.0940864Z Configure : 04.21.00.093968
+2026-11-15T16:21:02.0311826Z Setting Up Routes : 04.21.02.031051
+2026-11-15T16:21:02.1325959Z Exiting Configure : 04.21.02.132411
+2026-11-15T16:21:03.4751128Z Hosting environment: Production
+2026-11-15T16:21:03.4757332Z Content root path: /opt/Kudu
+2026-11-15T16:21:03.4762654Z Now listening on: http://<IP>:8181
+2026-11-15T16:21:03.4767055Z Application started. Press Ctrl+C to shut down.
+2026-11-15T16:21:33.3057689Z     __ __          __      __    _ __     
+2026-11-15T16:21:33.3058575Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-11-15T16:21:33.3058599Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-11-15T16:21:33.3058611Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-11-15T16:21:33.3058624Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-11-15T16:21:33.3058636Z 
+2026-11-15T16:21:33.3058653Z                                           
+2026-11-15T16:21:33.3058667Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-11-15T16:21:33.3058693Z 
+2026-11-15T16:21:33.3058706Z Documentation: http://aka.ms/webapp-linux
+2026-11-15T16:21:33.3058718Z Kudu Version : 20261028.4
+2026-11-15T16:21:33.3058731Z Commit       : ba8c3afbea2152999ddfb4d0bc584b7930f0c635
+2026-11-15T16:21:33.3058743Z Instance Name: lw0sdlwk0002N7
+2026-11-15T16:21:33.3058758Z Instance Id  : ff658300eddad1c3f077dd4a34ab735ddc289731a761d2fed0aed11557821f2c
+2026-11-15T16:21:33.3058769Z 
+2026-11-15T16:21:34.4930363Z chown: changing ownership of '/temp': Operation not permitted
+2026-11-15T16:21:34.5533037Z chmod: changing permissions of '/temp': Operation not permitted
+2026-11-15T16:21:40.3524011Z Restarting OpenBSD Secure Shell server: sshd.
+2026-11-15T16:21:40.5322586Z node not running, starting node /opt/webssh/index.js
+2026-11-15T16:21:51.6647760Z Sun Nov 15 16:21:51 UTC 2026 running .net core
+2026-11-15T16:21:52.7556198Z log4net:ERROR Could not create Appender [RollingLogFileAppender] of type [log4net.Appender.RollingFileAppender,log4net]. Reported error follows.
+2026-11-15T16:21:52.7864759Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T16:21:52.7870336Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T16:21:52.7870436Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T16:21:52.7870518Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T16:21:52.7870536Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T16:21:52.7876181Z log4net:ERROR Appender named [RollingLogFileAppender] not found.
+2026-11-15T16:21:52.8479783Z log4net:ERROR Could not create Appender [DeploymentLogAppender] of type [log4net.Appender.RollingFileAppender]. Reported error follows.
+2026-11-15T16:21:52.8485557Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T16:21:52.8489068Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T16:21:52.8489117Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T16:21:52.8489135Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T16:21:52.8493058Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T16:21:52.8496947Z log4net:ERROR Appender named [DeploymentLogAppender] not found.
+2026-11-15T16:21:53.0948612Z Startup : 04.21.53.086530
+2026-11-15T16:21:53.1069711Z Configure Services : 04.21.53.106865
+2026-11-15T16:21:53.4364554Z Configure : 04.21.53.436334
+2026-11-15T16:21:53.9156155Z Setting Up Routes : 04.21.53.915498
+2026-11-15T16:21:54.0253317Z Exiting Configure : 04.21.54.025221
+2026-11-15T16:21:54.2161213Z Hosting environment: Production
+2026-11-15T16:21:54.2235943Z Content root path: /opt/Kudu
+2026-11-15T16:21:54.2240424Z Now listening on: http://<IP>:8181
+2026-11-15T16:21:54.2243027Z Application started. Press Ctrl+C to shut down.
+2026-11-15T16:22:43.3449833Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:22:43.3552332Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:22:43.3552589Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:22:43.3556385Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:22:43.3558678Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:22:43.3558715Z    at lambda_method21(Closure, Object, Object[])
+2026-11-15T16:22:43.3560949Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:22:43.3560987Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:22:43.3564117Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:22:43.3564165Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:22:43.3564179Z --- End of stack trace from previous location ---
+2026-11-15T16:22:43.3566475Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:22:43.3566513Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:22:43.3568738Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:22:43.3568772Z --- End of stack trace from previous location ---
+2026-11-15T16:22:43.3571110Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:22:43.3571147Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:22:43.3571161Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:22:43.3573443Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:22:43.3573477Z --- End of stack trace from previous location ---
+2026-11-15T16:22:43.3667212Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:22:43.3667299Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:22:43.3667514Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:22:43.3667530Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:22:43.3667541Z --- End of stack trace from previous location ---
+2026-11-15T16:22:43.3667656Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:22:43.3667669Z --- End of stack trace from previous location ---
+2026-11-15T16:22:43.3667683Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:22:43.4161248Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:22:43.4161799Z httpRequest.Method = GET
+2026-11-15T16:22:43.4162102Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:22:43.4162252Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:22:43.4164149Z URI path = /Error
+2026-11-15T16:22:43.4347530Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:22:43.4347661Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:22:43.4347675Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:22:43.4348396Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:22:43.4348420Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4348572Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:22:43.4348591Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4348991Z          --- End of inner exception stack trace ---
+2026-11-15T16:22:43.4349011Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4349818Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4350005Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4350044Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:22:43.4350058Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:22:43.4350203Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4350345Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4350361Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4350555Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:22:43.4350784Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:22:43.4350802Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:22:43.4350974Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:22:43.4351172Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:23:46.9377451Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:23:46.9377636Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:23:46.9377654Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:23:46.9377672Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 67
+2026-11-15T16:23:46.9377685Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:23:46.9377697Z    at lambda_method22(Closure, Object, Object[])
+2026-11-15T16:23:46.9377716Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:23:46.9377728Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:23:46.9377747Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:23:46.9377766Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:23:46.9377831Z --- End of stack trace from previous location ---
+2026-11-15T16:23:46.9377847Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:23:46.9377861Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:23:46.9377873Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:23:46.9377883Z --- End of stack trace from previous location ---
+2026-11-15T16:23:46.9377899Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:23:46.9377912Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:23:46.9377925Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:23:46.9377937Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:23:46.9377946Z --- End of stack trace from previous location ---
+2026-11-15T16:23:46.9377961Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:23:46.9377974Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:23:46.9377988Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:23:46.9378000Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:23:46.9378010Z --- End of stack trace from previous location ---
+2026-11-15T16:23:46.9378039Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:23:46.9378048Z --- End of stack trace from previous location ---
+2026-11-15T16:23:46.9378062Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:23:46.9994399Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:23:46.9994541Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:23:46.9994558Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:23:46.9994983Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:23:46.9995007Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9995149Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:23:46.9995167Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9995276Z          --- End of inner exception stack trace ---
+2026-11-15T16:23:46.9995294Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9995481Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9995621Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9995635Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:23:46.9995686Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:23:46.9995849Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9996021Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9996038Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9996173Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:23:46.9996312Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:23:46.9996347Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:23:46.9996483Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:23:46.9996658Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:24:00.4919410Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:24:00.4925292Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:24:00.4925370Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:24:00.4925390Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:24:00.4925403Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:24:00.4925414Z    at lambda_method21(Closure, Object, Object[])
+2026-11-15T16:24:00.4925432Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:24:00.4925445Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:24:00.4925459Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:00.4925543Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:24:00.4925554Z --- End of stack trace from previous location ---
+2026-11-15T16:24:00.4925566Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:24:00.4925579Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:00.4925591Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:24:00.4925601Z --- End of stack trace from previous location ---
+2026-11-15T16:24:00.4925617Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:24:00.4925629Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:24:00.4925642Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:00.4925653Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:24:00.4925662Z --- End of stack trace from previous location ---
+2026-11-15T16:24:00.4925676Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:00.4925690Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:00.4925701Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:24:00.4925726Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:24:00.4925735Z --- End of stack trace from previous location ---
+2026-11-15T16:24:00.4925748Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:24:00.4925757Z --- End of stack trace from previous location ---
+2026-11-15T16:24:00.4925770Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:24:00.4935397Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:24:00.4935831Z httpRequest.Method = GET
+2026-11-15T16:24:00.4936192Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:24:00.4936371Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:24:00.4936818Z URI path = /Error
+2026-11-15T16:24:00.5017734Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:24:00.5017845Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:24:00.5017859Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:24:00.5017904Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:24:00.5017919Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5017932Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:24:00.5017948Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5017958Z          --- End of inner exception stack trace ---
+2026-11-15T16:24:00.5017973Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5017987Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5018001Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5018012Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:24:00.5018026Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:24:00.5018041Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5018054Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5018067Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5018098Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:24:00.5018116Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:24:00.5018129Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:24:00.5018141Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:24:00.5018157Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:24:09.8374429Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:24:09.8374701Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:24:09.8374718Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:24:09.8374735Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:24:09.8374749Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:24:09.8374761Z    at lambda_method21(Closure, Object, Object[])
+2026-11-15T16:24:09.8374782Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:24:09.8374863Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:24:09.8374880Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:09.8374893Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:24:09.8374902Z --- End of stack trace from previous location ---
+2026-11-15T16:24:09.8374914Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:24:09.8374928Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:09.8374940Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:24:09.8374950Z --- End of stack trace from previous location ---
+2026-11-15T16:24:09.8374967Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:24:09.8374979Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:24:09.8374993Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:09.8375004Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:24:09.8375013Z --- End of stack trace from previous location ---
+2026-11-15T16:24:09.8375027Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:09.8375039Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:09.8375064Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:24:09.8375077Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:24:09.8375086Z --- End of stack trace from previous location ---
+2026-11-15T16:24:09.8375099Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:24:09.8375109Z --- End of stack trace from previous location ---
+2026-11-15T16:24:09.8375122Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:24:09.8375131Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:24:09.8375140Z httpRequest.Method = GET
+2026-11-15T16:24:09.8375150Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:24:09.8375159Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:24:09.8375168Z URI path = /Error
+2026-11-15T16:24:09.8385358Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:24:09.8385501Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:24:09.8385519Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:24:09.8390097Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:24:09.8390190Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8392534Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:24:09.8392572Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8394796Z          --- End of inner exception stack trace ---
+2026-11-15T16:24:09.8394834Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8397178Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8399746Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8399782Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:24:09.8400249Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:24:09.8403620Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8484006Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8484115Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8484133Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:24:09.8484151Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:24:09.8484165Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:24:09.8484182Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:24:09.8484197Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:24:13.3566413Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:24:13.3566701Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:24:13.3566718Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:24:13.3566737Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:24:13.3566755Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:24:13.3568029Z    at lambda_method21(Closure, Object, Object[])
+2026-11-15T16:24:13.3568054Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:24:13.3568067Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:24:13.3568080Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:13.3568093Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:24:13.3568103Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.3568117Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:24:13.3568130Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:13.3568142Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:24:13.3568151Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.3568166Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:24:13.3568179Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:24:13.3568194Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:13.3568206Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:24:13.3568228Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.3568241Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:13.3568254Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:13.3568266Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:24:13.3568278Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:24:13.3568288Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.3568301Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:24:13.3568310Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.3568324Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:24:13.3577764Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:24:13.3624315Z httpRequest.Method = GET
+2026-11-15T16:24:13.3624412Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:24:13.3624426Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:24:13.3624437Z URI path = /Error
+2026-11-15T16:24:13.3630026Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:24:13.3630115Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:24:13.3630128Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:24:13.3632543Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:24:13.3632583Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3635841Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:24:13.3635886Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3638712Z          --- End of inner exception stack trace ---
+2026-11-15T16:24:13.3638755Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816240Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816366Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816380Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:24:13.3816445Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816461Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816475Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816488Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816502Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:24:13.3816520Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:24:13.3816535Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:24:13.3816548Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:24:13.3816562Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:24:13.3829716Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:24:13.4030849Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:24:13.4030998Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:24:13.4033866Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:24:13.4036744Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:24:13.4036783Z    at lambda_method21(Closure, Object, Object[])
+2026-11-15T16:24:13.4121644Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:24:13.4121765Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:24:13.4121783Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:13.4121796Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:24:13.4121807Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.4121820Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:24:13.4121834Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:13.4121845Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:24:13.4121854Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.4121903Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:24:13.4121917Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:24:13.4121929Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:13.4121940Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:24:13.4121960Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.4121974Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:13.4121988Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:13.4121999Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:24:13.4122012Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:24:13.4122021Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.4122033Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:24:13.4122042Z --- End of stack trace from previous location ---
+2026-11-15T16:24:13.4122067Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:24:13.4217853Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:24:13.4221846Z httpRequest.Method = GET
+2026-11-15T16:24:13.4225423Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:24:13.4230564Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:24:13.4233838Z URI path = /Error
+2026-11-15T16:24:13.4414877Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:24:13.4415108Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:24:13.4415126Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:24:13.4419492Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:24:13.4419579Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4423023Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:24:13.4423111Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4430508Z          --- End of inner exception stack trace ---
+2026-11-15T16:24:13.4430620Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4433180Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4435425Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4435460Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:24:13.4435474Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:24:13.4607024Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4607180Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4607196Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4607215Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:24:13.4607278Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:24:13.4607294Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:24:13.4607307Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:24:13.4607323Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:24:32.9726501Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:24:32.9726806Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:24:32.9726828Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:24:32.9726847Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:24:32.9726864Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:24:32.9726877Z    at lambda_method21(Closure, Object, Object[])
+2026-11-15T16:24:32.9727965Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:24:32.9727992Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:24:32.9728033Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:32.9728049Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:24:32.9728061Z --- End of stack trace from previous location ---
+2026-11-15T16:24:32.9728077Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:24:32.9728092Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:32.9728106Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:24:32.9728117Z --- End of stack trace from previous location ---
+2026-11-15T16:24:32.9728137Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:24:32.9728151Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:24:32.9728166Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:32.9728180Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:24:32.9728193Z --- End of stack trace from previous location ---
+2026-11-15T16:24:32.9728209Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:32.9728225Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:32.9728250Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:24:32.9728265Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:24:32.9728277Z --- End of stack trace from previous location ---
+2026-11-15T16:24:32.9728292Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:24:32.9728303Z --- End of stack trace from previous location ---
+2026-11-15T16:24:32.9728321Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:24:32.9734334Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:24:32.9734671Z httpRequest.Method = GET
+2026-11-15T16:24:32.9734929Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:24:32.9735146Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:24:32.9735353Z URI path = /Error
+2026-11-15T16:24:32.9782436Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:24:32.9782496Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:24:32.9782658Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:24:32.9782670Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:24:32.9782702Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9782715Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:24:32.9782731Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783007Z          --- End of inner exception stack trace ---
+2026-11-15T16:24:32.9783024Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783517Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783595Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783607Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:24:32.9783620Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783636Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783650Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783675Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783689Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:24:32.9783706Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:24:32.9783721Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:24:32.9783732Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:24:32.9783747Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:24:46.2597339Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:24:46.2597734Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:24:46.2597751Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:24:46.2597772Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:24:46.2597786Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:24:46.2597797Z    at lambda_method30(Closure, Object, Object[])
+2026-11-15T16:24:46.2597875Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:24:46.2597887Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:24:46.2597902Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:46.2597915Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:24:46.2597925Z --- End of stack trace from previous location ---
+2026-11-15T16:24:46.2597937Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:24:46.2597949Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:46.2597962Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:24:46.2597972Z --- End of stack trace from previous location ---
+2026-11-15T16:24:46.2597988Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:24:46.2598000Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:24:46.2598014Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:24:46.2598024Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:24:46.2598034Z --- End of stack trace from previous location ---
+2026-11-15T16:24:46.2598055Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:46.2598070Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:24:46.2598081Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:24:46.2598093Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:24:46.2598103Z --- End of stack trace from previous location ---
+2026-11-15T16:24:46.2598115Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:24:46.2598125Z --- End of stack trace from previous location ---
+2026-11-15T16:24:46.2598138Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:24:46.2866650Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:24:46.2869670Z httpRequest.Method = GET
+2026-11-15T16:24:46.2872052Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:24:46.2874937Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:24:46.2877179Z URI path = /Error
+2026-11-15T16:24:46.3141254Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:24:46.3141397Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:24:46.3141416Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:24:46.3142763Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:24:46.3142814Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3143781Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:24:46.3143822Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3144664Z          --- End of inner exception stack trace ---
+2026-11-15T16:24:46.3144703Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3145527Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3146277Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3146322Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:24:46.3146337Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:24:46.3149284Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3150309Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3150347Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3151129Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:24:46.3151908Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:24:46.3151943Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:24:46.3152801Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:24:46.3153260Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:25:27.4882072Z Exception Message : One or more errors occurred. (No route to host (<IP>:50555))
+2026-11-15T16:25:27.4882251Z Exception StackTrace :    at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+2026-11-15T16:25:27.4882268Z    at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+2026-11-15T16:25:27.4882576Z    at Kudu.Services.Diagnostics.HttpRequestExtensions.ForwardToContainer(String route, HttpRequestMessage request) in /tmp/KuduLite/Kudu.Services/Diagnostics/HttpRequestExtensions.cs:line 59
+2026-11-15T16:25:27.4882593Z    at Kudu.Services.Jobs.JobsController.ForwardJobRequestToContainer(String route) in /tmp/KuduLite/Kudu.Services/Jobs/JobsController.cs:line 201
+2026-11-15T16:25:27.4882605Z    at lambda_method30(Closure, Object, Object[])
+2026-11-15T16:25:27.4882625Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+2026-11-15T16:25:27.4882637Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+2026-11-15T16:25:27.4882653Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:25:27.4882668Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+2026-11-15T16:25:27.4882678Z --- End of stack trace from previous location ---
+2026-11-15T16:25:27.4882691Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+2026-11-15T16:25:27.4882703Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:25:27.4882729Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+2026-11-15T16:25:27.4882740Z --- End of stack trace from previous location ---
+2026-11-15T16:25:27.4882757Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+2026-11-15T16:25:27.4882770Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+2026-11-15T16:25:27.4882784Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+2026-11-15T16:25:27.4882795Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+2026-11-15T16:25:27.4882805Z --- End of stack trace from previous location ---
+2026-11-15T16:25:27.4882820Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:25:27.4882832Z    at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+2026-11-15T16:25:27.4882844Z    at Microsoft.AspNetCore.Builder.RouterMiddleware.Invoke(HttpContext httpContext)
+2026-11-15T16:25:27.4882857Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_9>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 549
+2026-11-15T16:25:27.4882866Z --- End of stack trace from previous location ---
+2026-11-15T16:25:27.4882880Z    at Kudu.Services.Web.Startup.<>c.<<Configure>b__11_8>d.MoveNext() in /tmp/KuduLite/Kudu.Services.Web/Startup.cs:line 511
+2026-11-15T16:25:27.4882889Z --- End of stack trace from previous location ---
+2026-11-15T16:25:27.4882903Z    at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 101
+2026-11-15T16:25:27.4882925Z X-MS-VIA-EXTENSIONS-ROUTE = true
+2026-11-15T16:25:27.4882935Z httpRequest.Method = GET
+2026-11-15T16:25:27.4882945Z X-MS-CLIENT-AUTHORIZATION-SOURCE = RoleBased
+2026-11-15T16:25:27.4882954Z X-MS-CLIENT-ROLEBASED-CONTRIBUTOR = 
+2026-11-15T16:25:27.4882963Z URI path = /Error
+2026-11-15T16:25:27.5179577Z fail: Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware[1]
+2026-11-15T16:25:27.5179717Z       An unhandled exception has occurred while executing the request.
+2026-11-15T16:25:27.5179734Z       System.Net.Http.HttpRequestException: No route to host (<IP>:50555)
+2026-11-15T16:25:27.5179745Z        ---> System.Net.Sockets.SocketException (113): No route to host
+2026-11-15T16:25:27.5179760Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179773Z          at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
+2026-11-15T16:25:27.5179787Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179799Z          --- End of inner exception stack trace ---
+2026-11-15T16:25:27.5179816Z          at System.Net.Http.HttpConnectionPool.ConnectToTcpHostAsync(String host, Int32 port, HttpRequestMessage initialRequest, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179831Z          at System.Net.Http.HttpConnectionPool.ConnectAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179881Z          at System.Net.Http.HttpConnectionPool.CreateHttp11ConnectionAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179894Z          at System.Net.Http.HttpConnectionPool.InjectNewHttp11ConnectionAsync(QueueItem queueItem)
+2026-11-15T16:25:27.5179906Z          at System.Threading.Tasks.TaskCompletionSourceWithCancellation`1.WaitWithCancellationAsync(CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179921Z          at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179933Z          at System.Net.Http.DiagnosticsHandler.SendAsyncCore(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179946Z          at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179961Z          at System.Net.Http.SocketsHttpHandler.<SendAsync>g__CreateHandlerAndSendAsync|118_0(HttpRequestMessage request, CancellationToken cancellationToken)
+2026-11-15T16:25:27.5179979Z          at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+2026-11-15T16:25:27.5179992Z          at Kudu.Services.Web.Tracing.TraceMiddleware.Invoke(HttpContext context) in /tmp/KuduLite/Kudu.Services.Web/Tracing/TraceMiddleware.cs:line 107
+2026-11-15T16:25:27.5180004Z          at Microsoft.AspNetCore.ResponseCompression.ResponseCompressionMiddleware.InvokeCore(HttpContext context)
+2026-11-15T16:25:27.5180019Z          at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+2026-11-15T16:32:21.1706103Z Deploy Async
+2026-11-15T16:32:24.6335063Z Operation performed by Microsoft Oryx, https://github.com/Microsoft/Oryx
+2026-11-15T16:32:24.6662785Z You can report issues at https://github.com/Microsoft/Oryx/issues
+2026-11-15T16:32:24.7047014Z 
+2026-11-15T16:32:24.7558787Z Oryx Version: 0.2.20261027.2+7d151c179c42733038d1f2fdc2573f076fa61d1c, Commit: 7d151c179c42733038d1f2fdc2573f076fa61d1c, ReleaseTagName: 20261027.2
+2026-11-15T16:32:24.8063714Z 
+2026-11-15T16:32:24.8434112Z Build Operation ID: cbc3b201a9b73987
+2026-11-15T16:32:24.8752110Z Repository Commit : <ID>
+2026-11-15T16:32:24.9238597Z OS Type           : bookworm
+2026-11-15T16:32:24.9558040Z Image Type        : githubactions
+2026-11-15T16:32:24.9798431Z 
+2026-11-15T16:32:24.9975186Z Primary SDK Storage URL: https://oryx-cdn.microsoft.io
+2026-11-15T16:32:25.0187575Z Backup SDK Storage URL: 
+2026-11-15T16:32:25.0295124Z ACR SDK Registry URL: https://mcr.microsoft.com
+2026-11-15T16:32:25.0400016Z SDK provider status:
+2026-11-15T16:32:25.0550962Z   External ACR SDK provider: Enabled
+2026-11-15T16:32:25.0782939Z   External SDK provider: Disabled
+2026-11-15T16:32:25.1031628Z   Direct ACR SDK provider: Enabled
+2026-11-15T16:32:25.1182621Z   Blob SDK provider: Disabled
+2026-11-15T16:32:25.1291603Z External ACR SDK provider is enabled. Only using user-specified platform: python
+2026-11-15T16:32:25.1398266Z Detecting platforms...
+2026-11-15T16:32:25.2246974Z External ACR provider resolved version '3.12.16' for python.
+2026-11-15T16:32:25.2511346Z Version resolved using external ACR SDK provider.
+2026-11-15T16:32:25.3035766Z Detected following platforms:
+2026-11-15T16:32:25.3463558Z   python: 3.12.16
+2026-11-15T16:32:25.3947503Z Requesting SDK from ACR via external provider: python 3.12.16 (bookworm)
+2026-11-15T16:32:30.1432222Z Successfully pulled SDK from ACR via external provider: python 3.12.16
+2026-11-15T16:32:30.2124464Z SDK for 'python' version '3.12.16' fetched via external ACR provider.
+2026-11-15T16:32:30.2546981Z Version '3.12.16' of platform 'python' is not installed. Generating script to install it...
+2026-11-15T16:32:30.6141183Z 
+2026-11-15T16:32:30.7135524Z Using intermediate directory '/tmp/8df4336068028a9'.
+2026-11-15T16:32:30.7426847Z 
+2026-11-15T16:32:30.7710503Z Copying files to the intermediate directory...
+2026-11-15T16:32:30.8042245Z Copying files to intermediate directory done in 0 sec(s).
+2026-11-15T16:32:30.8361294Z 
+2026-11-15T16:32:30.8638910Z Source directory     : /tmp/8df4336068028a9
+2026-11-15T16:32:30.9444788Z Destination directory: /home/site/wwwroot
+2026-11-15T16:32:30.9853455Z 
+2026-11-15T16:32:31.0524129Z Installing platform...
+2026-11-15T16:32:31.0934078Z 
+2026-11-15T16:32:31.1341606Z Downloading and extracting 'python' version '3.12.16' to '/tmp/oryx/platforms/python/3.12.16'...
+2026-11-15T16:32:31.1732745Z Detected image debian flavor: bookworm.
+2026-11-15T16:32:31.2523825Z SDK binary download was skipped. Looking for cached tarball...
+2026-11-15T16:32:31.2853841Z Found tarball at /var/OryxAcrSdks/python/python-bookworm-3.12.16.tar.gz
+2026-11-15T16:32:44.5722042Z .........
+2026-11-15T16:32:44.5726798Z Successfully extracted python version 3.12.16 from cached tarball.
+2026-11-15T16:32:44.7121236Z 
+2026-11-15T16:32:44.7527556Z Platform installation done in 14 sec(s).
+2026-11-15T16:32:44.8324933Z Running build script snippets...
+2026-11-15T16:32:44.8725482Z Python Version: /tmp/oryx/platforms/python/3.12.16/bin/python3.12
+2026-11-15T16:32:44.9307621Z Creating directory for command manifest file if it does not exist
+2026-11-15T16:32:44.9693825Z Removing existing manifest file
+2026-11-15T16:32:45.0298474Z Python Virtual Environment: antenv
+2026-11-15T16:32:45.0612360Z Creating virtual environment...
+2026-11-15T16:32:45.1011283Z Executing: /tmp/oryx/platforms/python/3.12.16/bin/python3.12 -m venv antenv --copies --system-site-packages
+2026-11-15T16:32:55.3020235Z ......
+2026-11-15T16:32:55.3026303Z Activating virtual environment...
+2026-11-15T16:32:55.4122728Z Fast build is enabled
+2026-11-15T16:32:55.4630907Z Installing uv...
+2026-11-15T16:33:00.1514870Z Collecting uv
+2026-11-15T16:33:00.1966333Z   Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+2026-11-15T16:33:00.2891954Z Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.4 MB)
+2026-11-15T16:33:00.5392128Z Installing collected packages: uv
+2026-11-15T16:33:01.6784326Z Successfully installed uv-0.13.8
+2026-11-15T16:33:02.7868166Z 
+2026-11-15T16:33:02.8469653Z [notice] A new release of pip is available: 25.0.1 -> 26.3
+2026-11-15T16:33:02.8861335Z [notice] To update, run: pip install --upgrade pip
+2026-11-15T16:33:03.9265998Z Oryx dependency resolution done in 8 sec(s).
+2026-11-15T16:33:04.0055921Z uv is already installed, skipping installation...
+2026-11-15T16:33:04.0641436Z Running uv pip install...
+2026-11-15T16:33:11.0503138Z ..
+2026-11-15T16:33:11.0509059Z Using Python 3.12.16 environment at: antenv
+2026-11-15T16:33:11.1193576Z Resolved 25 packages in 40ms
+2026-11-15T16:33:11.1530805Z Downloading cryptography (4.5MiB)
+2026-11-15T16:33:11.2018085Z  Downloaded cryptography
+2026-11-15T16:33:11.2497860Z Prepared 25 packages in 1.41s
+2026-11-15T16:33:11.2825619Z Installed 25 packages in 81ms
+2026-11-15T16:33:11.3259031Z Bytecode compiled 790 files in 5.50s
+2026-11-15T16:33:11.3618290Z  + azure-core==1.41.0
+2026-11-15T16:33:11.4087253Z  + azure-cosmos==4.17.1
+2026-11-15T16:33:11.4589167Z  + azure-identity==1.27.0
+2026-11-15T16:33:11.4724586Z  + azure-storage-queue==12.18.1
+2026-11-15T16:33:11.5047800Z  + blinker==1.9.0
+2026-11-15T16:33:11.5556522Z  + certifi==2026.10.23
+2026-11-15T16:33:11.6036582Z  + cffi==2.1.1
+2026-11-15T16:33:11.6453556Z  + charset-normalizer==3.5.2
+2026-11-15T16:33:11.7040485Z  + click==8.5.1
+2026-11-15T16:33:11.7445735Z  + cryptography==50.0.2
+2026-11-15T16:33:11.7827252Z  + flask==3.1.3
+2026-11-15T16:33:11.8153793Z  + gunicorn==27.0.1
+2026-11-15T16:33:11.8550219Z  + idna==3.20
+2026-11-15T16:33:11.8936573Z  + isodate==0.7.2
+2026-11-15T16:33:11.9251976Z  + itsdangerous==2.2.0
+2026-11-15T16:33:11.9554615Z  + jinja2==3.1.6
+2026-11-15T16:33:12.0045726Z  + markupsafe==3.0.4
+2026-11-15T16:33:12.0556228Z  + msal==1.39.0
+2026-11-15T16:33:12.0768739Z  + msal-extensions==1.3.1
+2026-11-15T16:33:12.1026890Z  + pycparser==3.12
+2026-11-15T16:33:12.1268471Z  + pyjwt==2.15.1
+2026-11-15T16:33:12.1439333Z  + requests==2.34.2
+2026-11-15T16:33:12.2327247Z  + typing-extensions==4.16.0
+2026-11-15T16:33:12.2714516Z  + urllib3==2.8.0
+2026-11-15T16:33:12.3184000Z  + werkzeug==3.1.9
+2026-11-15T16:33:12.3571533Z uv pip install done in 8 sec(s).
+2026-11-15T16:33:12.4192791Z Oryx dependency resolution artifacts written to '/home/site/deployments/<ID>/dependency-resolution'.
+2026-11-15T16:33:12.5093707Z Not a vso image, so not writing build commands
+2026-11-15T16:33:12.5779927Z 
+2026-11-15T16:33:12.6368697Z Copying 'requirements.txt' to destination directory...
+2026-11-15T16:33:12.6784661Z Done copying requirements.txt to destination directory.
+2026-11-15T16:33:12.7364232Z Build script snippets done in 27 sec(s).
+2026-11-15T16:33:12.7854487Z Preparing output...
+2026-11-15T16:33:12.8261831Z Compressing source directory directly to destination (optimized path)...
+2026-11-15T16:33:12.8851616Z Using zstd for compression
+2026-11-15T16:33:15.0120372Z Copied the compressed output to '/home/site/wwwroot'
+2026-11-15T16:33:15.0897480Z Direct compression with zstd done in 4 sec(s).
+2026-11-15T16:33:15.1229688Z 
+2026-11-15T16:33:15.1647474Z Removing existing manifest file
+2026-11-15T16:33:15.1829451Z Creating a manifest file...
+2026-11-15T16:33:15.1933599Z Manifest file created.
+2026-11-15T16:33:15.2094286Z Generating .ostype from DEBIAN_FLAVOR environment variable.
+2026-11-15T16:33:15.2201179Z 
+2026-11-15T16:33:15.2306609Z Total execution done in 45 sec(s).
+2026-11-15T16:53:26.1789375Z Deploy Async
+2026-11-15T16:53:29.7635397Z Operation performed by Microsoft Oryx, https://github.com/Microsoft/Oryx
+2026-11-15T16:53:29.8232113Z You can report issues at https://github.com/Microsoft/Oryx/issues
+2026-11-15T16:53:29.8529894Z 
+2026-11-15T16:53:29.8728346Z Oryx Version: 0.2.20261027.2+7d151c179c42733038d1f2fdc2573f076fa61d1c, Commit: 7d151c179c42733038d1f2fdc2573f076fa61d1c, ReleaseTagName: 20261027.2
+2026-11-15T16:53:29.9328455Z 
+2026-11-15T16:53:29.9820952Z Build Operation ID: 96284721cc4d0e67
+2026-11-15T16:53:29.9986969Z Repository Commit : <ID>
+2026-11-15T16:53:30.0094976Z OS Type           : bookworm
+2026-11-15T16:53:30.0333571Z Image Type        : githubactions
+2026-11-15T16:53:30.0820032Z 
+2026-11-15T16:53:30.1052625Z Primary SDK Storage URL: https://oryx-cdn.microsoft.io
+2026-11-15T16:53:30.1235907Z Backup SDK Storage URL: 
+2026-11-15T16:53:30.1462055Z ACR SDK Registry URL: https://mcr.microsoft.com
+2026-11-15T16:53:30.1637295Z SDK provider status:
+2026-11-15T16:53:30.1746967Z   External ACR SDK provider: Enabled
+2026-11-15T16:53:30.1848697Z   External SDK provider: Disabled
+2026-11-15T16:53:30.1948843Z   Direct ACR SDK provider: Enabled
+2026-11-15T16:53:30.2071087Z   Blob SDK provider: Disabled
+2026-11-15T16:53:30.2222219Z External ACR SDK provider is enabled. Only using user-specified platform: python
+2026-11-15T16:53:30.2513302Z Detecting platforms...
+2026-11-15T16:53:30.5306498Z External ACR provider resolved version '3.12.16' for python.
+2026-11-15T16:53:30.5429406Z Version resolved using external ACR SDK provider.
+2026-11-15T16:53:30.5928345Z Detected following platforms:
+2026-11-15T16:53:30.6235449Z   python: 3.12.16
+2026-11-15T16:53:30.9615892Z 
+2026-11-15T16:53:31.0619787Z Using intermediate directory '/tmp/8df4338f884471b'.
+2026-11-15T16:53:31.1214882Z 
+2026-11-15T16:53:31.1468389Z Copying files to the intermediate directory...
+2026-11-15T16:53:31.1728828Z Copying files to intermediate directory done in 0 sec(s).
+2026-11-15T16:53:31.2124813Z 
+2026-11-15T16:53:31.2625106Z Source directory     : /tmp/8df4338f884471b
+2026-11-15T16:53:31.3031938Z Destination directory: /home/site/wwwroot
+2026-11-15T16:53:31.3609350Z 
+2026-11-15T16:53:31.4616011Z Running build script snippets...
+2026-11-15T16:53:31.5035346Z Python Version: /tmp/oryx/platforms/python/3.12.16/bin/python3.12
+2026-11-15T16:53:31.5357913Z Creating directory for command manifest file if it does not exist
+2026-11-15T16:53:31.5713574Z Removing existing manifest file
+2026-11-15T16:53:31.6402640Z Python Virtual Environment: antenv
+2026-11-15T16:53:31.6705181Z Creating virtual environment...
+2026-11-15T16:53:31.7424498Z Executing: /tmp/oryx/platforms/python/3.12.16/bin/python3.12 -m venv antenv --copies --system-site-packages
+2026-11-15T16:53:42.3148866Z ......
+2026-11-15T16:53:42.3153606Z Activating virtual environment...
+2026-11-15T16:53:42.4060376Z Fast build is enabled
+2026-11-15T16:53:42.4529923Z Installing uv...
+2026-11-15T16:53:44.8636091Z Collecting uv
+2026-11-15T16:53:44.9053110Z   Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+2026-11-15T16:53:44.9426128Z Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.4 MB)
+2026-11-15T16:53:45.2237618Z Installing collected packages: uv
+2026-11-15T16:53:46.0722423Z Successfully installed uv-0.13.8
+2026-11-15T16:53:46.7919555Z 
+2026-11-15T16:53:46.8918516Z [notice] A new release of pip is available: 25.0.1 -> 26.3
+2026-11-15T16:53:46.9232857Z [notice] To update, run: pip install --upgrade pip
+2026-11-15T16:53:47.7496149Z Oryx dependency resolution done in 5 sec(s).
+2026-11-15T16:53:47.8507494Z uv is already installed, skipping installation...
+2026-11-15T16:53:47.8901436Z Running uv pip install...
+2026-11-15T16:53:53.9029519Z ..
+2026-11-15T16:53:53.9203396Z Using Python 3.12.16 environment at: antenv
+2026-11-15T16:53:54.0200506Z Resolved 25 packages in 50ms
+2026-11-15T16:53:54.0600544Z Installed 25 packages in 180ms
+2026-11-15T16:53:54.1019508Z Bytecode compiled 790 files in 5.78s
+2026-11-15T16:53:54.1624775Z  + azure-core==1.41.0
+2026-11-15T16:53:54.2813354Z  + azure-cosmos==4.17.1
+2026-11-15T16:53:54.3419352Z  + azure-identity==1.27.0
+2026-11-15T16:53:54.3822497Z  + azure-storage-queue==12.18.1
+2026-11-15T16:53:54.4119586Z  + blinker==1.9.0
+2026-11-15T16:53:54.4635537Z  + certifi==2026.10.23
+2026-11-15T16:53:54.5124539Z  + cffi==2.1.1
+2026-11-15T16:53:54.5463190Z  + charset-normalizer==3.5.2
+2026-11-15T16:53:54.5817793Z  + click==8.5.1
+2026-11-15T16:53:54.6206322Z  + cryptography==50.0.2
+2026-11-15T16:53:54.6382054Z  + flask==3.1.3
+2026-11-15T16:53:54.6491291Z  + gunicorn==27.0.1
+2026-11-15T16:53:54.6668166Z  + idna==3.20
+2026-11-15T16:53:54.7043998Z  + isodate==0.7.2
+2026-11-15T16:53:54.7436365Z  + itsdangerous==2.2.0
+2026-11-15T16:53:54.8020175Z  + jinja2==3.1.6
+2026-11-15T16:53:54.8610361Z  + markupsafe==3.0.4
+2026-11-15T16:53:54.9136720Z  + msal==1.39.0
+2026-11-15T16:53:54.9608355Z  + msal-extensions==1.3.1
+2026-11-15T16:53:55.0008182Z  + pycparser==3.12
+2026-11-15T16:53:55.0534956Z  + pyjwt==2.15.1
+2026-11-15T16:53:55.1019171Z  + requests==2.34.2
+2026-11-15T16:53:55.1607428Z  + typing-extensions==4.16.0
+2026-11-15T16:53:55.2023958Z  + urllib3==2.8.0
+2026-11-15T16:53:55.2522021Z  + werkzeug==3.1.9
+2026-11-15T16:53:55.2832689Z uv pip install done in 6 sec(s).
+2026-11-15T16:53:55.2976256Z Oryx dependency resolution artifacts written to '/home/site/deployments/<ID>/dependency-resolution'.
+2026-11-15T16:53:55.5608188Z Not a vso image, so not writing build commands
+2026-11-15T16:53:55.5608457Z 
+2026-11-15T16:53:55.5608474Z Copying 'requirements.txt' to destination directory...
+2026-11-15T16:53:55.5608486Z Done copying requirements.txt to destination directory.
+2026-11-15T16:53:55.5608496Z Build script snippets done in 23 sec(s).
+2026-11-15T16:53:55.5608505Z Preparing output...
+2026-11-15T16:53:55.5608517Z Compressing source directory directly to destination (optimized path)...
+2026-11-15T16:53:55.5608525Z Using zstd for compression
+2026-11-15T16:53:58.5804799Z Copied the compressed output to '/home/site/wwwroot'
+2026-11-15T16:53:58.6372435Z Direct compression with zstd done in 4 sec(s).
+2026-11-15T16:53:58.6586940Z 
+2026-11-15T16:53:58.6937918Z Removing existing manifest file
+2026-11-15T16:53:58.7055410Z Creating a manifest file...
+2026-11-15T16:53:58.7252000Z Manifest file created.
+2026-11-15T16:53:58.7685190Z Generating .ostype from DEBIAN_FLAVOR environment variable.
+2026-11-15T16:53:58.8094080Z 
+2026-11-15T16:53:58.8395231Z Total execution done in 27 sec(s).
+2026-11-15T16:57:38.3406127Z Deploy Async
+2026-11-15T16:57:42.4470777Z Operation performed by Microsoft Oryx, https://github.com/Microsoft/Oryx
+2026-11-15T16:57:42.5469239Z You can report issues at https://github.com/Microsoft/Oryx/issues
+2026-11-15T16:57:42.5896386Z 
+2026-11-15T16:57:42.6098644Z Oryx Version: 0.2.20261027.2+7d151c179c42733038d1f2fdc2573f076fa61d1c, Commit: 7d151c179c42733038d1f2fdc2573f076fa61d1c, ReleaseTagName: 20261027.2
+2026-11-15T16:57:42.6405716Z 
+2026-11-15T16:57:42.6768046Z Build Operation ID: 9ea700561ed82096
+2026-11-15T16:57:42.7391891Z Repository Commit : <ID>
+2026-11-15T16:57:42.7876138Z OS Type           : bookworm
+2026-11-15T16:57:42.8205273Z Image Type        : githubactions
+2026-11-15T16:57:42.8315397Z 
+2026-11-15T16:57:42.8603036Z Primary SDK Storage URL: https://oryx-cdn.microsoft.io
+2026-11-15T16:57:42.8862791Z Backup SDK Storage URL: 
+2026-11-15T16:57:42.9083197Z ACR SDK Registry URL: https://mcr.microsoft.com
+2026-11-15T16:57:42.9202155Z SDK provider status:
+2026-11-15T16:57:42.9384236Z   External ACR SDK provider: Enabled
+2026-11-15T16:57:42.9539569Z   External SDK provider: Disabled
+2026-11-15T16:57:42.9879286Z   Direct ACR SDK provider: Enabled
+2026-11-15T16:57:43.0112461Z   Blob SDK provider: Disabled
+2026-11-15T16:57:43.0364383Z External ACR SDK provider is enabled. Only using user-specified platform: python
+2026-11-15T16:57:43.0660803Z Detecting platforms...
+2026-11-15T16:57:43.2506502Z External ACR provider resolved version '3.12.16' for python.
+2026-11-15T16:57:43.2903091Z Version resolved using external ACR SDK provider.
+2026-11-15T16:57:43.3210856Z Detected following platforms:
+2026-11-15T16:57:43.3601809Z   python: 3.12.16
+2026-11-15T16:57:43.6972532Z 
+2026-11-15T16:57:43.8235277Z Using intermediate directory '/tmp/8df43398f1f3b81'.
+2026-11-15T16:57:43.8992713Z 
+2026-11-15T16:57:43.9306420Z Copying files to the intermediate directory...
+2026-11-15T16:57:43.9589252Z Copying files to intermediate directory done in 0 sec(s).
+2026-11-15T16:57:44.0081041Z 
+2026-11-15T16:57:44.0588579Z Source directory     : /tmp/8df43398f1f3b81
+2026-11-15T16:57:44.1218375Z Destination directory: /home/site/wwwroot
+2026-11-15T16:57:44.1557975Z 
+2026-11-15T16:57:44.2370128Z Running build script snippets...
+2026-11-15T16:57:44.2954426Z Python Version: /tmp/oryx/platforms/python/3.12.16/bin/python3.12
+2026-11-15T16:57:44.3129481Z Creating directory for command manifest file if it does not exist
+2026-11-15T16:57:44.3240588Z Removing existing manifest file
+2026-11-15T16:57:44.3428739Z Python Virtual Environment: antenv
+2026-11-15T16:57:44.3855679Z Creating virtual environment...
+2026-11-15T16:57:44.4556319Z Executing: /tmp/oryx/platforms/python/3.12.16/bin/python3.12 -m venv antenv --copies --system-site-packages
+2026-11-15T16:57:54.3976561Z .....
+2026-11-15T16:57:54.4051890Z Activating virtual environment...
+2026-11-15T16:57:54.4872390Z Fast build is enabled
+2026-11-15T16:57:54.5246679Z Installing uv...
+2026-11-15T16:57:56.9657939Z Collecting uv
+2026-11-15T16:57:57.0645249Z   Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+2026-11-15T16:57:57.0856585Z Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.4 MB)
+2026-11-15T16:57:57.4042962Z Installing collected packages: uv
+2026-11-15T16:57:58.3131579Z Successfully installed uv-0.13.8
+2026-11-15T16:57:58.7382217Z 
+2026-11-15T16:57:58.7786381Z [notice] A new release of pip is available: 25.0.1 -> 26.3
+2026-11-15T16:57:58.8093722Z [notice] To update, run: pip install --upgrade pip
+2026-11-15T16:57:59.3503112Z Oryx dependency resolution done in 5 sec(s).
+2026-11-15T16:57:59.4592431Z uv is already installed, skipping installation...
+2026-11-15T16:57:59.5008502Z Running uv pip install...
+2026-11-15T16:58:07.8407981Z ....
+2026-11-15T16:58:07.8409730Z Using Python 3.12.16 environment at: antenv
+2026-11-15T16:58:07.9283535Z Resolved 25 packages in 39ms
+2026-11-15T16:58:07.9986723Z Installed 25 packages in 214ms
+2026-11-15T16:58:08.0570912Z Bytecode compiled 790 files in 8.03s
+2026-11-15T16:58:08.1399070Z  + azure-core==1.41.0
+2026-11-15T16:58:08.1984425Z  + azure-cosmos==4.17.1
+2026-11-15T16:58:08.2569819Z  + azure-identity==1.27.0
+2026-11-15T16:58:08.3184743Z  + azure-storage-queue==12.18.1
+2026-11-15T16:58:08.3686038Z  + blinker==1.9.0
+2026-11-15T16:58:08.4204546Z  + certifi==2026.10.23
+2026-11-15T16:58:08.4712722Z  + cffi==2.1.1
+2026-11-15T16:58:08.5208012Z  + charset-normalizer==3.5.2
+2026-11-15T16:58:08.5500168Z  + click==8.5.1
+2026-11-15T16:58:08.6173613Z  + cryptography==50.0.2
+2026-11-15T16:58:08.6686394Z  + flask==3.1.3
+2026-11-15T16:58:08.6987129Z  + gunicorn==27.0.1
+2026-11-15T16:58:08.7366976Z  + idna==3.20
+2026-11-15T16:58:08.7767234Z  + isodate==0.7.2
+2026-11-15T16:58:08.8488139Z  + itsdangerous==2.2.0
+2026-11-15T16:58:08.9185899Z  + jinja2==3.1.6
+2026-11-15T16:58:08.9768493Z  + markupsafe==3.0.4
+2026-11-15T16:58:09.0077019Z  + msal==1.39.0
+2026-11-15T16:58:09.0486621Z  + msal-extensions==1.3.1
+2026-11-15T16:58:09.0796427Z  + pycparser==3.12
+2026-11-15T16:58:09.1123180Z  + pyjwt==2.15.1
+2026-11-15T16:58:09.1267512Z  + requests==2.34.2
+2026-11-15T16:58:09.1475411Z  + typing-extensions==4.16.0
+2026-11-15T16:58:09.1625372Z  + urllib3==2.8.0
+2026-11-15T16:58:09.1792150Z  + werkzeug==3.1.9
+2026-11-15T16:58:09.1930497Z uv pip install done in 8 sec(s).
+2026-11-15T16:58:09.2168398Z Oryx dependency resolution artifacts written to '/home/site/deployments/<ID>/dependency-resolution'.
+2026-11-15T16:58:09.2662789Z Not a vso image, so not writing build commands
+2026-11-15T16:58:09.3275112Z 
+2026-11-15T16:58:09.3967003Z Copying 'requirements.txt' to destination directory...
+2026-11-15T16:58:09.4764864Z Done copying requirements.txt to destination directory.
+2026-11-15T16:58:09.5074345Z Build script snippets done in 24 sec(s).
+2026-11-15T16:58:09.5476147Z Preparing output...
+2026-11-15T16:58:09.5810540Z Compressing source directory directly to destination (optimized path)...
+2026-11-15T16:58:09.5992151Z Using zstd for compression
+2026-11-15T16:58:12.0959002Z Copied the compressed output to '/home/site/wwwroot'
+2026-11-15T16:58:12.1961233Z Direct compression with zstd done in 4 sec(s).
+2026-11-15T16:58:12.2434706Z 
+2026-11-15T16:58:12.3033644Z Removing existing manifest file
+2026-11-15T16:58:12.3432648Z Creating a manifest file...
+2026-11-15T16:58:12.4232513Z Manifest file created.
+2026-11-15T16:58:12.4633001Z Generating .ostype from DEBIAN_FLAVOR environment variable.
+2026-11-15T16:58:12.5433252Z 
+2026-11-15T16:58:12.5746838Z Total execution done in 29 sec(s).
+2026-11-15T17:00:18.1317607Z Deploy Async
+2026-11-15T17:00:22.7773205Z Operation performed by Microsoft Oryx, https://github.com/Microsoft/Oryx
+2026-11-15T17:00:22.8388255Z You can report issues at https://github.com/Microsoft/Oryx/issues
+2026-11-15T17:00:22.8787122Z 
+2026-11-15T17:00:22.9009604Z Oryx Version: 0.2.20261027.2+7d151c179c42733038d1f2fdc2573f076fa61d1c, Commit: 7d151c179c42733038d1f2fdc2573f076fa61d1c, ReleaseTagName: 20261027.2
+2026-11-15T17:00:22.9384422Z 
+2026-11-15T17:00:22.9898643Z Build Operation ID: 745d4084969a895c
+2026-11-15T17:00:23.0077354Z Repository Commit : <ID>
+2026-11-15T17:00:23.0189482Z OS Type           : bookworm
+2026-11-15T17:00:23.0325566Z Image Type        : githubactions
+2026-11-15T17:00:23.0527800Z 
+2026-11-15T17:00:23.0640967Z Primary SDK Storage URL: https://oryx-cdn.microsoft.io
+2026-11-15T17:00:23.0815861Z Backup SDK Storage URL: 
+2026-11-15T17:00:23.0922077Z ACR SDK Registry URL: https://mcr.microsoft.com
+2026-11-15T17:00:23.1029653Z SDK provider status:
+2026-11-15T17:00:23.1166338Z   External ACR SDK provider: Enabled
+2026-11-15T17:00:23.1269805Z   External SDK provider: Disabled
+2026-11-15T17:00:23.1380014Z   Direct ACR SDK provider: Enabled
+2026-11-15T17:00:23.1485628Z   Blob SDK provider: Disabled
+2026-11-15T17:00:23.1918976Z External ACR SDK provider is enabled. Only using user-specified platform: python
+2026-11-15T17:00:23.2250522Z Detecting platforms...
+2026-11-15T17:00:23.7679552Z External ACR provider resolved version '3.12.16' for python.
+2026-11-15T17:00:23.7905876Z Version resolved using external ACR SDK provider.
+2026-11-15T17:00:23.9106918Z Detected following platforms:
+2026-11-15T17:00:23.9682421Z   python: 3.12.16
+2026-11-15T17:00:24.4716925Z 
+2026-11-15T17:00:24.6199506Z Using intermediate directory '/tmp/8df4339ee448c6c'.
+2026-11-15T17:00:24.6683077Z 
+2026-11-15T17:00:24.6903356Z Copying files to the intermediate directory...
+2026-11-15T17:00:24.7861701Z Copying files to intermediate directory done in 0 sec(s).
+2026-11-15T17:00:24.8587167Z 
+2026-11-15T17:00:24.9362630Z Source directory     : /tmp/8df4339ee448c6c
+2026-11-15T17:00:24.9765067Z Destination directory: /home/site/wwwroot
+2026-11-15T17:00:25.0184401Z 
+2026-11-15T17:00:25.1174650Z Running build script snippets...
+2026-11-15T17:00:25.1679971Z Python Version: /tmp/oryx/platforms/python/3.12.16/bin/python3.12
+2026-11-15T17:00:25.2270971Z Creating directory for command manifest file if it does not exist
+2026-11-15T17:00:25.2969149Z Removing existing manifest file
+2026-11-15T17:00:25.3384596Z Python Virtual Environment: antenv
+2026-11-15T17:00:25.3968721Z Creating virtual environment...
+2026-11-15T17:00:25.4369181Z Executing: /tmp/oryx/platforms/python/3.12.16/bin/python3.12 -m venv antenv --copies --system-site-packages
+2026-11-15T17:00:34.6374573Z .....
+2026-11-15T17:00:34.6377583Z Activating virtual environment...
+2026-11-15T17:00:34.7082346Z Fast build is enabled
+2026-11-15T17:00:34.7769084Z Installing uv...
+2026-11-15T17:00:37.4771419Z Collecting uv
+2026-11-15T17:00:37.5484151Z   Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (11 kB)
+2026-11-15T17:00:37.6283206Z Using cached uv-0.13.8-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.4 MB)
+2026-11-15T17:00:38.2148175Z Installing collected packages: uv
+2026-11-15T17:00:39.7109977Z Successfully installed uv-0.13.8
+2026-11-15T17:00:40.1729378Z 
+2026-11-15T17:00:40.1934446Z [notice] A new release of pip is available: 25.0.1 -> 26.3
+2026-11-15T17:00:40.2337578Z [notice] To update, run: pip install --upgrade pip
+2026-11-15T17:00:41.1941952Z Oryx dependency resolution done in 7 sec(s).
+2026-11-15T17:00:41.2760173Z uv is already installed, skipping installation...
+2026-11-15T17:00:41.3141100Z Running uv pip install...
+2026-11-15T17:00:47.1685886Z .
+2026-11-15T17:00:47.1691107Z Using Python 3.12.16 environment at: antenv
+2026-11-15T17:00:47.2175136Z Resolved 25 packages in 30ms
+2026-11-15T17:00:47.2783374Z Installed 25 packages in 218ms
+2026-11-15T17:00:47.3661322Z Bytecode compiled 790 files in 5.64s
+2026-11-15T17:00:47.4146760Z  + azure-core==1.41.0
+2026-11-15T17:00:47.4565631Z  + azure-cosmos==4.17.1
+2026-11-15T17:00:47.5265985Z  + azure-identity==1.27.0
+2026-11-15T17:00:47.5738308Z  + azure-storage-queue==12.18.1
+2026-11-15T17:00:47.6457341Z  + blinker==1.9.0
+2026-11-15T17:00:47.6957449Z  + certifi==2026.10.23
+2026-11-15T17:00:47.7424541Z  + cffi==2.1.1
+2026-11-15T17:00:47.7533538Z  + charset-normalizer==3.5.2
+2026-11-15T17:00:47.7646424Z  + click==8.5.1
+2026-11-15T17:00:47.8036465Z  + cryptography==50.0.2
+2026-11-15T17:00:47.8335973Z  + flask==3.1.3
+2026-11-15T17:00:47.8780601Z  + gunicorn==27.0.1
+2026-11-15T17:00:47.9129703Z  + idna==3.20
+2026-11-15T17:00:47.9478371Z  + isodate==0.7.2
+2026-11-15T17:00:47.9618242Z  + itsdangerous==2.2.0
+2026-11-15T17:00:47.9722306Z  + jinja2==3.1.6
+2026-11-15T17:00:48.0112620Z  + markupsafe==3.0.4
+2026-11-15T17:00:48.0242977Z  + msal==1.39.0
+2026-11-15T17:00:48.0541936Z  + msal-extensions==1.3.1
+2026-11-15T17:00:48.0920946Z  + pycparser==3.12
+2026-11-15T17:00:48.1723179Z  + pyjwt==2.15.1
+2026-11-15T17:00:48.2209288Z  + requests==2.34.2
+2026-11-15T17:00:48.2908047Z  + typing-extensions==4.16.0
+2026-11-15T17:00:48.3238025Z  + urllib3==2.8.0
+2026-11-15T17:00:48.3932992Z  + werkzeug==3.1.9
+2026-11-15T17:00:48.4735861Z uv pip install done in 6 sec(s).
+2026-11-15T17:00:48.5419134Z Oryx dependency resolution artifacts written to '/home/site/deployments/<ID>/dependency-resolution'.
+2026-11-15T17:00:48.5934942Z Not a vso image, so not writing build commands
+2026-11-15T17:00:48.6713459Z 
+2026-11-15T17:00:48.7105669Z Copying 'requirements.txt' to destination directory...
+2026-11-15T17:00:48.7830567Z Done copying requirements.txt to destination directory.
+2026-11-15T17:00:48.8322200Z Build script snippets done in 22 sec(s).
+2026-11-15T17:00:48.8476878Z Preparing output...
+2026-11-15T17:00:48.8621738Z Compressing source directory directly to destination (optimized path)...
+2026-11-15T17:00:48.8813554Z Using zstd for compression
+2026-11-15T17:00:51.9357558Z Copied the compressed output to '/home/site/wwwroot'
+2026-11-15T17:00:52.0995226Z Direct compression with zstd done in 4 sec(s).
+2026-11-15T17:00:52.1197580Z 
+2026-11-15T17:00:52.1849152Z Removing existing manifest file
+2026-11-15T17:00:52.2166103Z Creating a manifest file...
+2026-11-15T17:00:52.2358489Z Manifest file created.
+2026-11-15T17:00:52.2661538Z Generating .ostype from DEBIAN_FLAVOR environment variable.
+2026-11-15T17:00:52.3547131Z 
+2026-11-15T17:00:52.4458626Z Total execution done in 28 sec(s).
+2026-11-15T17:05:55.9647338Z     __ __          __      __    _ __     
+2026-11-15T17:05:56.0332813Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-11-15T17:05:56.0332936Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-11-15T17:05:56.0332951Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-11-15T17:05:56.0332964Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-11-15T17:05:56.0332975Z 
+2026-11-15T17:05:56.0332996Z                                           
+2026-11-15T17:05:56.0333009Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-11-15T17:05:56.0333031Z 
+2026-11-15T17:05:56.0333045Z Documentation: http://aka.ms/webapp-linux
+2026-11-15T17:05:56.0333058Z Kudu Version : 20261028.4
+2026-11-15T17:05:56.0333072Z Commit       : ba8c3afbea2152999ddfb4d0bc584b7930f0c635
+2026-11-15T17:05:56.0333085Z Instance Name: lw0sdlwk0002N7
+2026-11-15T17:05:56.0333105Z Instance Id  : ff658300eddad1c3f077dd4a34ab735ddc289731a761d2fed0aed11557821f2c
+2026-11-15T17:05:56.0333117Z 
+2026-11-15T17:05:57.1479653Z chown: changing ownership of '/temp': Operation not permitted
+2026-11-15T17:05:57.1798925Z chmod: changing permissions of '/temp': Operation not permitted
+2026-11-15T17:06:10.0348910Z Restarting OpenBSD Secure Shell server: sshd.
+2026-11-15T17:06:10.4731385Z node not running, starting node /opt/webssh/index.js
+2026-11-15T17:06:32.7350129Z Sun Nov 15 17:06:32 UTC 2026 running .net core
+2026-11-15T17:06:34.8491779Z log4net:ERROR Could not create Appender [RollingLogFileAppender] of type [log4net.Appender.RollingFileAppender,log4net]. Reported error follows.
+2026-11-15T17:06:35.1788731Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T17:06:35.1792562Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T17:06:35.1792633Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T17:06:35.1792678Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T17:06:35.1792699Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T17:06:35.1973865Z log4net:ERROR Appender named [RollingLogFileAppender] not found.
+2026-11-15T17:06:35.2794013Z log4net:ERROR Could not create Appender [DeploymentLogAppender] of type [log4net.Appender.RollingFileAppender]. Reported error follows.
+2026-11-15T17:06:35.2876911Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T17:06:35.2880337Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T17:06:35.2880400Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T17:06:35.2880420Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T17:06:35.2882757Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T17:06:35.2885658Z log4net:ERROR Appender named [DeploymentLogAppender] not found.
+2026-11-15T17:06:36.4689827Z Startup : 05.06.36.448629
+2026-11-15T17:06:36.7176670Z Configure Services : 05.06.36.597348
+2026-11-15T17:12:56.6378916Z     __ __          __      __    _ __     
+2026-11-15T17:12:56.6384788Z    / //_/_  _ ____/ /_  __/ /   (_) /____ 
+2026-11-15T17:12:56.6384902Z   / ,< / / / / __  / / / / /   / / __/ _  
+2026-11-15T17:12:56.6384917Z  / /| / /_/ / /_/ / /_/ / /___/ / /_/  __/
+2026-11-15T17:12:56.6384930Z /_/ |_\__,_/\__,_/\__,_/_____/_/\__/\___/ 
+2026-11-15T17:12:56.6384942Z 
+2026-11-15T17:12:56.6384961Z                                           
+2026-11-15T17:12:56.6384973Z DEBUG CONSOLE | AZURE APP SERVICE ON LINUX
+2026-11-15T17:12:56.6384984Z 
+2026-11-15T17:12:56.6384996Z Documentation: http://aka.ms/webapp-linux
+2026-11-15T17:12:56.6385011Z Kudu Version : 20261028.4
+2026-11-15T17:12:56.6385035Z Commit       : ba8c3afbea2152999ddfb4d0bc584b7930f0c635
+2026-11-15T17:12:56.6385048Z Instance Name: lw0sdlwk0002N7
+2026-11-15T17:12:56.6385065Z Instance Id  : ff658300eddad1c3f077dd4a34ab735ddc289731a761d2fed0aed11557821f2c
+2026-11-15T17:12:56.6385078Z 
+2026-11-15T17:12:56.9883972Z chown: changing ownership of '/temp': Operation not permitted
+2026-11-15T17:12:57.0177191Z chmod: changing permissions of '/temp': Operation not permitted
+2026-11-15T17:12:59.9972848Z Restarting OpenBSD Secure Shell server: sshd.
+2026-11-15T17:13:00.1286793Z node not running, starting node /opt/webssh/index.js
+2026-11-15T17:13:07.9271930Z Sun Nov 15 17:13:07 UTC 2026 running .net core
+2026-11-15T17:13:08.4773004Z log4net:ERROR Could not create Appender [RollingLogFileAppender] of type [log4net.Appender.RollingFileAppender,log4net]. Reported error follows.
+2026-11-15T17:13:08.5688057Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_2026-11-15_lw0sdlwk0002N7_scm_docker.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T17:13:08.5688348Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T17:13:08.5688369Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T17:13:08.5688386Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T17:13:08.5688441Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T17:13:08.5688458Z log4net:ERROR Appender named [RollingLogFileAppender] not found.
+2026-11-15T17:13:08.5927197Z log4net:ERROR Could not create Appender [DeploymentLogAppender] of type [log4net.Appender.RollingFileAppender]. Reported error follows.
+2026-11-15T17:13:08.5933664Z System.IO.IOException: The system cannot open the device or file specified. : '_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling'. One or more system calls failed: fstat("/home/.dotnet/corefx/Runtime/SharedMemory/.dotnet/shm/session1/_var_log_kudulogs_deployments_2026-11-15_lw0sdlwk0002N7_scm_deployment.log_rolling", &info) == 0; info.st_uid == 65534; info.st_uid != 1003;
+2026-11-15T17:13:08.5937084Z    at System.Threading.Mutex.CreateMutexCore(Boolean initiallyOwned, String name, NamedWaitHandleOptionsInternal options, Boolean& createdNew)
+2026-11-15T17:13:08.5937150Z    at System.Threading.Mutex..ctor(Boolean initiallyOwned, String name)
+2026-11-15T17:13:08.5937167Z    at log4net.Appender.RollingFileAppender.ActivateOptions()
+2026-11-15T17:13:08.5959855Z    at log4net.Repository.Hierarchy.XmlHierarchyConfigurator.ParseAppender(XmlElement appenderElement)
+2026-11-15T17:13:08.5965449Z log4net:ERROR Appender named [DeploymentLogAppender] not found.
+2026-11-15T17:13:08.8474637Z Startup : 05.13.08.838117
+2026-11-15T17:13:08.8657031Z Configure Services : 05.13.08.865579
+2026-11-15T17:13:09.2464150Z Configure : 05.13.09.246193
+2026-11-15T17:13:09.8655513Z Setting Up Routes : 05.13.09.865447
+2026-11-15T17:13:09.8948688Z Exiting Configure : 05.13.09.894703
+2026-11-15T17:13:10.1142016Z Hosting environment: Production
+2026-11-15T17:13:10.1145639Z Content root path: /opt/Kudu
+2026-11-15T17:13:10.1248565Z Now listening on: http://<IP>:8181
+2026-11-15T17:13:10.1248796Z Application started. Press Ctrl+C to shut down.

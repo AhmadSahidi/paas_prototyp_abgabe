@@ -1,0 +1,105 @@
+**********************
+nStart der Windows PowerShell-Aufzeichnung
+Startzeit: 20261115182816
+Benutzername: <RECHNER>\<NAME>
+RunAs-Benutzer: <RECHNER>\<NAME>
+Konfigurationsname: 
+Computer: <RECHNER> (Microsoft Windows NT 10.0.26300.0)
+Hostanwendung: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\<BENUTZER>\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Prozess-ID: 16088
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: <IP>
+**********************
+Die Aufzeichnung wurde gestartet. Die Ausgabedatei ist "logs\aws_messures.txt".
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) $body = '{"text": "' + ("x" * 1001) + '"}'
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) az webapp log deployment list --name $APP --resource-group $RG --query "[0].received_time" -o tsv 2>&1 | Tee-Object -FilePath logs\azure_konfiguration2.txt -Append
+2026-11-15T17:00:18.2310258Z
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) $start = Get-Date
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) az webapp config appsettings set --name $APP --resource-group $RG --settings MAX_TEXT_LENGTH=2000 --output none
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) do {
+  Start-Sleep -Seconds 5
+  try { $code = (Invoke-WebRequest -Uri "$env:BASE_URL/notes" -Method Post -Body $body -ContentType "application/json" -UseBasicParsing).StatusCode }
+  catch { $code = $_.Exception.Response.StatusCode.value__ }
+  $sek = [int]((Get-Date) - $start).TotalSeconds
+  "$sek s: Statuscode $code" | Tee-Object -FilePath logs\azure_konfiguration2.txt -Append
+} until ($code -eq 201 -or $sek -gt 300)
+(.venv) TerminatingError(Invoke-WebRequest): "{"error":"text too long"}
+"
+62 s: Statuscode 400
+(.venv) TerminatingError(Invoke-WebRequest): "{"error":"text too long"}
+"
+67 s: Statuscode 400
+(.venv) TerminatingError(Invoke-WebRequest): "{"error":"text too long"}
+"
+72 s: Statuscode 400
+(.venv) TerminatingError(Invoke-WebRequest): "{"error":"text too long"}
+"
+78 s: Statuscode 400
+(.venv) TerminatingError(Invoke-WebRequest): "{"error":"text too long"}
+"
+83 s: Statuscode 400
+(.venv) TerminatingError(Invoke-WebRequest): "{"error":"text too long"}
+"
+88 s: Statuscode 400
+(.venv) TerminatingError(Invoke-WebRequest): "{"error":"text too long"}
+"
+93 s: Statuscode 400
+100 s: Statuscode 201
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) python -m pytest -q smoke_test.py 2>&1 | Tee-Object -FilePath logs\azure_konfiguration2.txt -Append
+....F.                                                                   [100%]
+================================== FAILURES ===================================
+_____________________________ test_text_too_long ______________________________
+
+    def test_text_too_long():
+        # setzt die Standardgrenze von 1000 Zeichen voraus (MAX_TEXT_LENGTH)
+>       assert requests.post(f"{BASE}/notes", json={"text": "x" * 1001}, timeout=30).status_code == 400
+E       AssertionError: assert 201 == 400
+E        +  where 201 = <Response [201]>.status_code
+E        +    where <Response [201]> = <function post at 0x0000026178449080>('https://<APP-NAME>.azurewebsites.net/notes', json={'text': 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'}, timeout=30)
+E        +      where <function post at 0x0000026178449080> = requests.post
+
+smoke_test.py:27: AssertionError
+=========================== short test summary info ===========================
+FAILED smoke_test.py::test_text_too_long - AssertionError: assert 201 == 400
+1 failed, 5 passed in 7.87s
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) az webapp log deployment list --name $APP --resource-group $RG --query "[0].received_time" -o tsv 2>&1 | Tee-Object -FilePath logs\azure_konfiguration2.txt -Append
+2026-11-15T17:00:18.2310258Z
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) az webapp config appsettings set --name $APP --resource-group $RG --settings MAX_TEXT_LENGTH=1000 --output none
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) az appservice plan show --name notes-plan --resource-group $RG --query "{tarif:sku.name, instanzen:sku.capacity}" -o table
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) python -m pytest -q smoke_test.py
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) python -m pytest -q smoke_test.py
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) az appservice plan show --name notes-plan --resource-group $RG --query "{tarif:sku.name, instanzen:sku.capacity}" -o table 2>&1 | Tee-Object -FilePath logs\azure_skalierung.txt
+Tarif    Instanzen
+-------  -----------
+B1       1
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) python -m pytest -q smoke_test.py
+
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B
+(.venv) python -m pytest -q smoke_test.py 2>&1 | Tee-Object -FilePath logs\azure_konfiguration2.txt -Append
+......                                                                   [100%]
+6 passed in 7.68s
+]633;D;0]633;A]633;P;Cwd=C:\x5cUsers\x5c<NAME>\x5cDesktop\x5cprototypPS C:\Users\<BENUTZER>\Desktop\prototyp> ]633;B

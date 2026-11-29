@@ -1,0 +1,4 @@
+2026-11-15T17:12:38.0723767Z Site is running with deployment version: <ID>
+2026-11-15T17:12:38.0732485Z Site started.
+2026-11-15T17:12:38.0970763Z State: Started, Action: None, LastError: ContainerStartupFailure, LastErrorTimestamp: 11/15/2026 17:06:38, LastErrorDetails: The container did not complete startup successfully. Please inspect your container logs for more details., Details: Site started at 11/15/2026 17:12:38 (UTC), DetailsLevel: INFO
+2026-11-15T17:12:38.1247181Z Site is running with patch version PYTHON-3.12.16

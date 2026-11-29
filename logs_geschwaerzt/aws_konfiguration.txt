@@ -1,0 +1,57 @@
+Environment details for: notes-web
+  Application name: notes
+  Region: eu-central-1
+  Deployed Version: app-ec94-261114_<KONTO-ID>
+  Environment ID: e-3mnxupginb
+  Platform: arn:aws:elasticbeanstalk:eu-central-1::platform/Python 3.12 running on 64bit Amazon Linux 2023/4.14.1
+  Tier: WebServer-Standard-1.0
+  CNAME: <EB-ADRESSE>.elasticbeanstalk.com
+  Updated: 2026-11-14 14:24:15.049000+00:00
+  Status: Ready
+  Health: Green
+Alert: The platform version that your environment is using isn't recommended. There's a recommended version in the same platform branch.
+
+2026-11-14 14:27:37    INFO    Environment update is starting.
+2026-11-14 14:27:42    INFO    Updating environment notes-web's configuration settings.
+2026-11-14 14:28:02    INFO    Rolling deployment policy enabled. Deploying to all 1 instance(s) in a single batch.
+2026-11-14 14:28:03    INFO    Instance deployment used the commands in your 'Procfile' to initiate startup of your application.
+2026-11-14 14:28:11    INFO    Instance deployment completed successfully.
+2026-11-14 14:28:31    INFO    Successfully deployed new configuration to environment.
+setenv: 58.1889876 s
+....F.                                                                   [100%]
+================================== FAILURES ===================================
+_____________________________ test_text_too_long ______________________________
+
+    def test_text_too_long():
+        # setzt die Standardgrenze von 1000 Zeichen voraus (MAX_TEXT_LENGTH)
+>       assert requests.post(f"{BASE}/notes", json={"text": "x" * 1001}, timeout=30).status_code == 400
+E       AssertionError: assert 201 == 400
+E        +  where 201 = <Response [201]>.status_code
+E        +    where <Response [201]> = <function post at 0x0000024B8E199080>('http://<EB-ADRESSE>.elasticbeanstalk.com/notes', json={'text': 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx'}, timeout=30)
+E        +      where <function post at 0x0000024B8E199080> = requests.post
+
+smoke_test.py:27: AssertionError
+=========================== short test summary info ===========================
+FAILED smoke_test.py::test_text_too_long - AssertionError: assert 201 == 400
+1 failed, 5 passed in 0.72s
+Environment details for: notes-web
+  Application name: notes
+  Region: eu-central-1
+  Deployed Version: app-ec94-261114_<KONTO-ID>
+  Environment ID: e-3mnxupginb
+  Platform: arn:aws:elasticbeanstalk:eu-central-1::platform/Python 3.12 running on 64bit Amazon Linux 2023/4.14.1
+  Tier: WebServer-Standard-1.0
+  CNAME: <EB-ADRESSE>.elasticbeanstalk.com
+  Updated: 2026-11-14 14:28:31.933000+00:00
+  Status: Ready
+  Health: Green
+Alert: The platform version that your environment is using isn't recommended. There's a recommended version in the same platform branch.
+
+2026-11-14 14:28:45    INFO    Environment update is starting.
+2026-11-14 14:28:51    INFO    Updating environment notes-web's configuration settings.
+2026-11-14 14:29:09    INFO    Rolling deployment policy enabled. Deploying to all 1 instance(s) in a single batch.
+2026-11-14 14:29:11    INFO    Instance deployment used the commands in your 'Procfile' to initiate startup of your application.
+2026-11-14 14:29:18    INFO    Instance deployment completed successfully.
+2026-11-14 14:29:37    INFO    Successfully deployed new configuration to environment.
+......                                                                   [100%]
+6 passed in 0.60s

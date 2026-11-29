@@ -1,0 +1,23 @@
+
+logs\azure_weblogs\LogFiles\StartupLogs\2026_11_15_lw0sdlwk0002N7_success.log:5977:2026-11-15T17:00:04.4618063+00:00 ContainerStream:     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\2026_11_15_lw0sdlwk0002N7_success.log:6029:2026-11-15T17:00:19.9650590+00:00 ContainerStream:     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\2026_11_15_lw0sdlwk0002N7_success.log:6081:2026-11-15T17:00:19.9894591+00:00 ContainerStream:     'x-ms-request-charge': '11.24'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:37:2026-11-15T17:12:38.6030164Z     'x-ms-request-charge': '2'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:90:2026-11-15T17:12:38.7545498Z     'x-ms-request-charge': '6.48'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:184:2026-11-15T17:12:40.0965188Z     'x-ms-request-charge': '6.48'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:259:2026-11-15T17:12:40.9952356Z     'x-ms-request-charge': '1.32'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:407:2026-11-15T17:12:42.2878803Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:459:2026-11-15T17:12:43.7155072Z     'x-ms-request-charge': '6.48'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:535:2026-11-15T17:12:44.0658891Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:587:2026-11-15T17:12:45.3986334Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:639:2026-11-15T17:12:46.7793996Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:691:2026-11-15T17:12:48.3761412Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:743:2026-11-15T17:12:49.1675297Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:795:2026-11-15T17:12:49.1841174Z     'x-ms-request-charge': '11.24'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:850:2026-11-15T17:12:49.2520517Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:902:2026-11-15T17:12:49.2760962Z     'x-ms-request-charge': '11.24'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:957:2026-11-15T17:12:49.3442430Z     'x-ms-request-charge': '1'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:1013:2026-11-15T17:12:49.3738911Z     'x-ms-request-charge': '11.24'
+logs\azure_weblogs\LogFiles\StartupLogs\.sources\2026_11_15_lw0sdlwk0002N7_containerStream.log:1068:2026-11-15T17:12:50.0874978Z     'x-ms-request-charge': '1'
+
+

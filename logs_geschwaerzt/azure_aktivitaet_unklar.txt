@@ -1,0 +1,6 @@
+Zeit                          Vorgang                                  Ausloeser
+----------------------------  ---------------------------------------  --------------------------
+2026-11-15T15:31:33.2352261Z  Microsoft.Web/sites/write                <E-MAIL>
+2026-11-15T15:30:26.9629622Z  Microsoft.Web/sites/write                <E-MAIL>
+2026-11-15T15:29:40.4245718Z  Microsoft.Storage/storageAccounts/write  <E-MAIL>
+2026-11-15T15:23:45.8696363Z  Microsoft.Web/serverFarms/write          <E-MAIL>
