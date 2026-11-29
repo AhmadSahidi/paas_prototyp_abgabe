@@ -8,7 +8,6 @@ KIND = "Note"
  
 def create_note(text):
     note = {"id": str(uuid.uuid4()), "text": text, "status": "pending", "wordcount": None}
-    # "text" nicht indexieren: indexierte Texte sind in Datastore auf 1500 Byte begrenzt
     entity = datastore.Entity(key=client.key(KIND, note["id"]), exclude_from_indexes=("text",))
     entity.update(note)
     client.put(entity)
