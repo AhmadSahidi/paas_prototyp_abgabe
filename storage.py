@@ -10,7 +10,7 @@ _table = boto3.resource(
 
 
 def _to_note(item):
-    # DynamoDB liefert Zahlen als Decimal; die Anwendung erwartet int
+    
     note = dict(item)
     if isinstance(note.get("wordcount"), Decimal):
         note["wordcount"] = int(note["wordcount"])
