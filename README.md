@@ -1,4 +1,4 @@
-# PaaS-Prototyp zur Bachelorarbeit
+# Platform as a Service - Prototyp zur Bachelorarbeit
 
 ## Beschreibung
 
@@ -30,7 +30,6 @@ Die Anwendung dient der Untersuchung von Anbieterabhängigkeiten bei der Übertr
 | `requirements.txt` | Benötigte Python-Bibliotheken |
 | `requirements-dev.txt` | Bibliotheken für die Smoke-Tests |
 | `smoke_test.py` | Prüfung der grundlegenden Anwendungsfunktionen |
-| `collect_metrics.py` | Erfassung der Kennzahlen zum Übertragungsaufwand |
 | `logs_geschwaerzt/` | Terminal- und Plattformprotokolle aller drei Varianten |
 
 ## Voraussetzungen
